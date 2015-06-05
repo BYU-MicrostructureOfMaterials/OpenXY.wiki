@@ -1,14 +1,14 @@
 # Welcome to OpenXY! 
-#### OpenXY is an analysis package written in Matlab for analyzing High-Resolution Electron Backscatter Diffraction (HR-EBSD) patterns developed by Brigham Young University
+#### OpenXY is an analysis package developed by Brigham Young University, written in Matlab, for performing cross-correlation analysis of High-Resolution Electron Backscatter Diffraction (HR-EBSD) patterns 
 
 ## Capabilities
 OpenXY has the following analysis functions
 - Perform HR-EBSD cross-correlation analysis to achieve higher-accuracy orientations
 - Use real or kinematically simulated reference patterns
 - Works for single and multi-grain scans
-- Calculate dislocation density
-- Use strain-minimization pattern-center calibration to improve accuracy for kinematically simulated reference patterns
-- Supports HKL(.ctf, .cpr) and OIM(.ang) data formats
+- Calculate geometrically necessary dislocation (GND) content
+- Use strain-minimization pattern-center calibration to improve pattern-center accuracy
+- Supports Oxford HKL(.ctf, .cpr) and OIM(.ang) data formats
 - Supports square, line, and hexagonal scans
 - Supports all common image formats
 
