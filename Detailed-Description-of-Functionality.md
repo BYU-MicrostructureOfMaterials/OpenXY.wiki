@@ -1,4 +1,3 @@
-#Detailed Description of Functionality
 ###Overview of Functionality
 The basic function of this software is to use the cross-correlation method to determine the deformation gradient, F, between the crystal lattices for that of a reference EBSD pattern and that of a measured pattern [1-3]. The deformation gradient tensor, F, can then be split into a rotation and strain component: F=R*U where the strain tensor, ε, is given by U=I+ε. 
 The reference pattern can either be a real pattern taken from a point on the sample (within the same grain as the measured pattern, since the orientations must be close), or a simulated pattern.
