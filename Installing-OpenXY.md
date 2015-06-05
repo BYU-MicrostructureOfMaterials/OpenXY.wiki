@@ -9,6 +9,7 @@ This approach will require the user to set up a GibHub account and install Git (
 6. Open MainGUI.m in Matlab and change the Matlab working directory to point to the \Code folder (prompt will appear the code is run). For system requirements click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki#system-requirements).
 
 To request write-permission:
+
 1. Star OpenXY on GitHub.com
 2. Send an email request to byuopenxy@gmail.com (include your GitHub ID)
 
