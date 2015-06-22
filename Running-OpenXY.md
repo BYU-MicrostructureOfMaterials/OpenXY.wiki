@@ -20,5 +20,5 @@ These instructions assume a basic understanding of Matlab functionality.
    * To change Reference Pattern type use the "Reference Image Type" dropdown:
      - Simulated: Uses kinematically simulated reference patterns to obtain absolute stress and stress data
      - Real-Grain Ref: Uses a real pattern automatically selected from a central portion of each grain
-     - Real-Single Ref: Uses a real pattern manually selected by user by image index (In Ref Image Index box).
+     - Real-Single Ref: Uses a real pattern manually selected by user by image index (In "Ref Image Index box").
 
