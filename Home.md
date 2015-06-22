@@ -1,5 +1,5 @@
 # Welcome to OpenXY! 
-#### OpenXY is an analysis package developed by Brigham Young University, written in Matlab, for performing cross-correlation analysis of High-Resolution Electron Backscatter Diffraction (HR-EBSD) patterns 
+##### OpenXY is an analysis package developed by Brigham Young University, written in Matlab, for performing cross-correlation analysis of High-Resolution Electron Backscatter Diffraction (HR-EBSD) patterns 
 
 ## Capabilities
 OpenXY has the following analysis functions
