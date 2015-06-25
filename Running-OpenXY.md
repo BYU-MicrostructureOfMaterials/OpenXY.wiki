@@ -62,4 +62,17 @@ These instructions assume a basic understanding of Matlab functionality.
    * For more info on Output Plotting click here
 
 ###MainGUI
-
+1. **Select Scan File:** Opens a window to select a .ang or .ctf fie. Automatically checks for the corresponding grain or .cpr file. Will display a warning message if none is found.
+2. Once a file is selected using (1), the name of the scan file is displayed
+3. Once a file is selected using (1), the folder of the scan file is displayed
+4. Once a file is selected using (1), the size (rows x columns) of the scan is displayed
+5. **Select First Image:** Opens a window to select the first image in the scan. All image types supported by the Matlab imread function are supported (includes .jpg, .tiff, .bmp, .gif, and .png). OpenXY will automatically attempt to verify if the image is the first image in the scan, and will query the user if a discrepancy is found.
+6. Once an image is selected using (5), the name of the image is displayed
+7. Once an image is selected using (5), the folder of images is displayed
+8. Once an image is selected using (5), the size of the image is displayed [pixel height x pixel width (size in KB)]
+9. **Select Output File:** Opens a window to select the location and base name of the output files. Automatically checks if any files will be overwritten
+10. Once a file is selected using (9), the name of the results file (.mat) is displayed. "AnalysisParams_" is appended to the name specified in (9)
+11. Once a file is selected using (9), the name of the corrected scan file (.ang or .ctf) is displayed. "Corr_" is appended to the name specified in (9)
+12. Once a file is selected using (9), the output folder is displayed
+13. **Scan Type:** Specifies the layout of the points of the scan. Select "Square" for a linearly aligned grid. Select "Hexagonal" for an offset grid pattern. Select "Square" for line scans.
+14. 
