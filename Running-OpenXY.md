@@ -75,4 +75,6 @@ These instructions assume a basic understanding of Matlab functionality.
 11. Once a file is selected using (9), the name of the corrected scan file (.ang or .ctf) is displayed. "Corr_" is appended to the name specified in (9)
 12. Once a file is selected using (9), the output folder is displayed
 13. **Scan Type:** Specifies the layout of the points of the scan. Select "Square" for a linearly aligned grid. Select "Hexagonal" for an offset grid pattern. Select "Square" for line scans.
-14. 
+14. **Material:** Select the material of scan. Select "Auto-detect" prior to selecting the scan file in (1) to allow OpenXY to attempt to identify the material from the grain or .cpr file. For more information on adding or editing materials click here
+15. **Processors:** Specifies the number of cores assigned the Matlab Parallel Processing pool. Defaults to one less than the total number of cores (not including logical cores) available. Select 1 core to disable parallel processing (for now, the parallel processing toolbox is still required).
+16. **PC Calibration:** Check to enable PC Calibration. Will open PCCalGUI at the beginning of the analysis. Uses strain minimization to correct the pattern center for each point of the scan, improving the accuracy of the strain calculation.
