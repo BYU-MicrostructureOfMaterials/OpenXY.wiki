@@ -1,4 +1,3 @@
-###Running OpenXY
 For installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY).
 
 ###Overview of Running OpenXY
@@ -62,4 +61,5 @@ These instructions assume a basic understanding of Matlab functionality.
    * Generate plots from list of available parameters
    * For more info on Output Plotting click here
 
-###Advanced Settings
+###MainGUI
+
