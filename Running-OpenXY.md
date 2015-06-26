@@ -95,3 +95,21 @@ These instructions assume a basic understanding of Matlab functionality.
 24. **ROI Settings:** Launches ROI Settings GUI to edit image filter and ROI selection settings. For more information click here.
 25. **Advanced Settings:** Launches Advanced Settings GUI to edit calculation options such as reference pattern type (real or simulated) and enable dislocation density calculation. For more information click here.
 26. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click here.
+
+###Advanced Settings
+![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/Advanced.PNG)
+
+1. **Reference Image Type:** Specifies the type and location of the reference images used in the cross-correlation analysis
+   * Simulated: Kinematically simulated patterns. Allows for absolute strain measurement.
+   * Real-Grain Ref: Selects a single reference pattern from a central position in each grain
+   * Real-Single Ref: User selects a reference image in (2) using the image's index ((2) will change from "Iteration Limit" to "Ref Image Index" when a Real reference pattern method is selected.)
+2. **Iteration Limit** OR **Ref Image Index:** 
+   * Iteration Limit: Specifies the number times the analysis will loop through the cross-correlation algorithm. For more information on the calculation click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality)
+   * Ref Image Index: For "Real-Single Ref" selection in (1), selects the image to be used as the reference pattern for the entire scan.
+3. **Standard Deviation:** Specifies the number of standard deviations of error to determine outlier ROI shifts to be removed. Typical values are between 2-4.
+4. **Misorientation Tol (Degrees):** 
+5. **Real Reference Selection:** 
+   * IQ > Fit > Cl: 
+   * Min Kernel Avg Miso: Enables (11)
+6. **Calculated Dislocation Density:** Check to enable dislocation density calculation. Will add an alpha_data structure to output file containing dislocation density data. Enables (7)-(9).
+7. **Split  Dislocation Density:** Enable (10)
