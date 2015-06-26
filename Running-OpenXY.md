@@ -62,6 +62,8 @@ These instructions assume a basic understanding of Matlab functionality.
    * For more info on Output Plotting click here
 
 ###MainGUI
+![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MainGUI.PNG_
+
 1. **Select Scan File:** Opens a window to select a .ang or .ctf fie. Automatically checks for the corresponding grain or .cpr file. Will display a warning message if none is found.
 2. Once a file is selected using (1), the name of the scan file is displayed
 3. Once a file is selected using (1), the folder of the scan file is displayed
@@ -78,3 +80,18 @@ These instructions assume a basic understanding of Matlab functionality.
 14. **Material:** Select the material of scan. Select "Auto-detect" prior to selecting the scan file in (1) to allow OpenXY to attempt to identify the material from the grain or .cpr file. For more information on adding or editing materials click here
 15. **Processors:** Specifies the number of cores assigned the Matlab Parallel Processing pool. Defaults to one less than the total number of cores (not including logical cores) available. Select 1 core to disable parallel processing (for now, the parallel processing toolbox is still required).
 16. **PC Calibration:** Check to enable PC Calibration. Will open PCCalGUI at the beginning of the analysis. Uses strain minimization to correct the pattern center for each point of the scan, improving the accuracy of the strain calculation.
+17. **Display Shifts:** Displays graphical representation of regions of interest (ROI) shifts during cross correlation. Not available with parallel processing, select 1 processor (15) to enable.
+18. **Run Button:** Starts cross-correlation analysis. The analysis steps are outlined below:
+   1. Extract information from scan file, correlate each point with an image file, and set up key variables.
+   2. Launch PC Calibration GUI (optional)
+   3. Perform cross-correlation using real or simulated reference images
+   4. Calculated dislocation density (optional)
+   5. Launch Output Plotting GUI
+19. **Load Previous Analysis:** Loads previous settings from previous session. May not load any settings if no settings were selected the last time MainGUI was launched.
+20. **Load Analysis:** Loads settings saved in a .mat file. File must contain a Settings structure. The output (AnalysisParams_...mat) file of a previous analysis may be selected to load the settings used in that analysis.
+21. **Save Analysis:** Saves current settings to a .mat file that may be reloaded later
+22. **Restore Default Settings:** Restores all settings to their initial settings when MainGUI is launched. This includes the scan, image, and output file selections.
+23. **Close:** Exits MainGUI and saves current settings to a temporary file (may be reloaded by (19))
+24. **ROI Settings:** Launches ROI Settings GUI to edit image filter and ROI selection settings. For more information click here.
+25. **Advanced Settings:** Launches Advanced Settings GUI to edit calculation options such as reference pattern type (real or simulated) and enable dislocation density calculation. For more information click here.
+26. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click here.
