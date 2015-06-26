@@ -62,7 +62,7 @@ These instructions assume a basic understanding of Matlab functionality.
    * For more info on Output Plotting click here
 
 ###MainGUI
-![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MainGUI.PNG_
+![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MainGUI.PNG)
 
 1. **Select Scan File:** Opens a window to select a .ang or .ctf fie. Automatically checks for the corresponding grain or .cpr file. Will display a warning message if none is found.
 2. Once a file is selected using (1), the name of the scan file is displayed
