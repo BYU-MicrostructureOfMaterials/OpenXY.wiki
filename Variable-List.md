@@ -49,47 +49,47 @@ Settings.XStar|Pattern center x-value for each point in the scan
 Settings.YStar|Pattern center y-value for each point in the scan
 Settings.ZStar|Pattern center z-value for each point in the scan
 Settings.g|Adjusted rotation matrix for each scan point (this is only different from original rotation if using simulated pattern approach)
-Settings.F|Deformation gradient tensor between reference and scan point for real pattern approach, or absolute deformation for simulated pattern approach
-Settings.Fa|Deformation gradient tensor between scan point and selected neighbor in x-direction
-Settings.Fc|Deformation gradient tensor between scan point and selected neighbor in y-direction
-Settings.U|Strain tensor for each point (obtained from polar decomposition of F) - either relative to reference point (real pattern method) or absolute (simulated pattern)
-Settings.Ua|Relative strain tensor between scan point and selected neighbor in x-direction
-Settings.Uc|Relative strain tensor between scan point and selected neighbor in y-direction
+Settings.F|Deformation gradient tensor between reference and scan point for real pattern approach, or absolute deformation for simulated pattern approach. (L-Scans only)
+Settings.Fa|Deformation gradient tensor between scan point and selected neighbor in x-direction (L-Scans only)
+Settings.Fc|Deformation gradient tensor between scan point and selected neighbor in y-direction (L-Scans only)
+Settings.U|Strain tensor for each point (obtained from polar decomposition of F) - either relative to reference point (real pattern method) or absolute (simulated pattern). (L-Scans only)
+Settings.Ua|Relative strain tensor between scan point and selected neighbor in x-direction (L-Scans only)
+Settings.Uc|Relative strain tensor between scan point and selected neighbor in y-direction (L-Scans only)
 Settings.SSE|'Sum-squared error' of ROI shifts between reference and scan pattern
-Settings.SSEa|
-Settings.SSEc|
+Settings.SSEa|'Sum-squared error' of ROI shifts between neighboring reference pattern in x direction and scan pattern (L-Scans only)
+Settings.SSEc|'Sum-squared error' of ROI shifts between neightboring reference pattern in y direction and scan pattern (L-Scans only)
 Settings.NewAngles|Euler angles for Settings.g
-Settings.AverageSSE|
+Settings.AverageSSE|Average of all SSE values
 Settings.data|See variables below
 Settings.roixc|Center of ROIs in x direction
 Settings.roiyc|Center of ROIs in y direction
-Settings.data.cols|
-Settings.data.rows|
-Settings.data.IQ|
-Settings.data.SSE|
-Settings.data.SSEa|
-Settings.data.SSEc|
-Settings.data.F|
-Settings.data.Fa|
-Settings.data.Fc|
+Settings.data.cols|Number of points in the X direction
+Settings.data.rows|Number of points in the Y direction
+Settings.data.IQ|Same as Settings.IQ
+Settings.data.SSE|Same as Settings.SSE
+Settings.data.SSEa|Same as Settings.SSE (L-Scans only)
+Settings.data.SSEc|Same as Settings.SEE(L-Scans only)
+Settings.data.F|Deformation gradient tensor between reference and scan point for real pattern approach, or absolute deformation for simulated pattern approach
+Settings.data.Fa|See Settings.Fa (L-Scans only)
+Settings.data.Fc|See Settings.Fc (L-Scans only)
 Settings.data.g|Same as Settings.NewAngles
 Settings.data.phi1rn|Same as Settings.data.g but individual Euler angles
 Settings.data.PHIrn|Same as Settings.data.g but individual Euler angles
 Settings.data.phi2rn|Same as Settings.data.g but individual Euler angles
-Settings.data.xpos|
-Settings.data.ypos|
+Settings.data.xpos|Same as Settings.XData
+Settings.data.ypos|Same as Settings.YData
 
 ###Alpha_data Structure
 |Variable|Comment|
 |--------|:------|
-alpha_data.r|
-alpha_data.c|
-alpha_data.Fa|
-alpha_data.Fc|
+alpha_data.r|Number of points in the x direction
+alpha_data.c|Number of points in the y direction
+alpha_data.Fa|See Settings.Fa
+alpha_data.Fc|See Settings.Fc
 alpha_data.alpha_total3|GND density calculated from column 3 of Nye tensor
 alpha_data.alpha_total5|GND density calculated from 5 Pantleon conditions
 alpha_data.alpha_total9|GND density calculated from all available elements of Nye tensor
-alpha_data.alpha|GND density using whichever is the preferred method (durrently 3-term method**)
+alpha_data.alpha|GND density using whichever is the preferred method (currently 3-term method**)
 alpha_data.misang|Maximum misorientation between scan point and chosen neighbor points (x and y)
 alpha_data.discount|Number of points not used in GND calc (due to high misorientation)
 alpha_data.intensityr|Not currently used***
