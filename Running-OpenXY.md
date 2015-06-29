@@ -127,7 +127,9 @@ These instructions assume a basic understanding of Matlab functionality.
 13. **Cancel:** Discards all changes and returns to MainGUI
 
 ###ROI Settings
+![ROI Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/ROISettings.PNG)
 The ROI Settings menu can only be opened once a scan file and first image have been selected in MainGUI
+
 1. **Original Image:** Original EBSD image without any filters or alterations. Will be cropped to a square.
 2. **Filtered Image:** EBSD image after filter values (9) are applied. Can be refreshed using (12)
 3. **Simulated Pattern:** Equivalent Simulated Pattern for the first image. Use Filtering (9) to change filters
