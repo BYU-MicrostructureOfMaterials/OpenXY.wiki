@@ -119,3 +119,30 @@ These instructions assume a basic understanding of Matlab functionality.
    * Positive integer: Number of points to skip
 
 ![Skip Points Help](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Code/SkipPoints.jpg)
+
+9. **IQ Cutoff:**
+10. **Split DD Method:**
+11. *Select Kernal Avg Miso File:**
+12. **Save & Close:** Saves all changes and returns to MainGUI
+13. **Cancel:** Discards all changes and returns to MainGUI
+
+###ROI Settings
+The ROI Settings menu can only be opened once a scan file and first image have been selected in MainGUI
+1. **Original Image:** Original EBSD image without any filters or alterations. Will be cropped to a square.
+2. **Filtered Image:** EBSD image after filter values (9) are applied. Can be refreshed using (12)
+3. **Simulated Pattern:** Equivalent Simulated Pattern for the first image. Use Filtering (9) to change filters
+4. **ROI Size:** Size of each ROI in percent of entire image
+5. *Number of ROI's:** Number of ROI's used in cross-correlation
+6. **ROI Style:** 3 Options
+   * Grid: Fixed number of ROIs at fixed locations on image arranged in a grid pattern. Do not exceed an ROI Size (4) of 33.
+   * Radial: ROI's arranged in a radial pattern about the center of the image
+   * Intensity: Centers each ROI on "bright spots" on the image
+7. **ROI Filtering:** 1x4 numeric vector: [lower radius (pixels), upper radius, smooth lower radius filter switch, smooth upper radius filter switch]. Used in CalcF.m for error function filter. Filtered by custffx.m. If smooth switches are off, it cuts out high and low frequencies in FFT space; if switches are on it smooths the interface at the cut-offs.
+8. **Image Filter Type:** 2 Options
+   * Standard:
+   * local thresh:
+9. **Image Filter Values:** Same as ROIFilter (7), but for entire image. Called in GetDefGradientTensor.m to ReadEBSDImage.m to custimfilt.m.
+10. **Save & Close:** Saves all changes and returns to MainGUI
+11. **Cancel:** Discards all changes and returns to MainGUI
+12. **Refresh Filtered Image:** Re-applies filter settings (8) and (9) to (2)
+13. **Update ROIs:** Displays ROIs on (2) and (3).
