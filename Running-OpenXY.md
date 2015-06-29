@@ -112,4 +112,10 @@ These instructions assume a basic understanding of Matlab functionality.
    * IQ > Fit > Cl: 
    * Min Kernel Avg Miso: Enables (11)
 6. **Calculated Dislocation Density:** Check to enable dislocation density calculation. Will add an alpha_data structure to output file containing dislocation density data. Enables (7)-(9).
-7. **Split  Dislocation Density:** Enable (10)
+7. **Split  Dislocation Density:** Enables (10)
+8. **Number of Points to Skip:** 3 options
+   * 'a': Runs all step sizes
+   * 't': Run step sizes of 2
+   * Positive integer: Number of points to skip
+
+![Skip Points Help](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Code/SkipPoints.jpg)
