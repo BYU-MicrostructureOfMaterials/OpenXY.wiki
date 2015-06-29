@@ -20,7 +20,7 @@ Settings.ScanType|Square or Hexagonal scan
 Settings.ROISizePercent|Size of ROI relative to EBSP
 Settings.NumROIs|Number of ROIs
 Settings.ROIStyle|Method of selecting ROIs (grid, radial, or intensity base selection)
-Settings.ROIFilter|1x4 numeric vector: [lower radius (pixels), upper radius, smooth lower radius filter switch, smooth upper radius filter switch]. Used in CalcF.m for error function filter. Filtered by custffx.m. If smooth switches are off, it cuts out high and low frequencies in FFT space; if switches are on it smooths the iterface at the cut-offs.
+Settings.ROIFilter|1x4 numeric vector: [lower radius (pixels), upper radius, smooth lower radius filter switch, smooth upper radius filter switch]. Used in CalcF.m for error function filter. Filtered by custffx.m. If smooth switches are off, it cuts out high and low frequencies in FFT space; if switches are on it smooths the interface at the cut-offs.
 Settings.ImageFilter|Same as ROIFilter, but for entire image. Called in GetDefGradientTensor.m to ReadEBSDImage.m to custimfilt.m.
 Settings.HROIMMethod|Switch for real or simulated pattern method
 Settings.IterationLimit|Number of iteration for simulated pattern convergence. 
