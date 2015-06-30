@@ -1,14 +1,16 @@
 For installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY).
 
 ###Contents
-[Overview of Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#over-of-running-openxy)
-[Detailed Instructions on Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#rdetailed-instruction-on-running-openxy)
-[MainGUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#maingui)
-[Advanced Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings)
-[ROI Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#roi-settings)
-[Microscope Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#microscope-settings)
-[PC Calibration GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#pc-calibration)
-[Output Plotting GUI)(https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
+* Instructions:
+   - [Overview of Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#over-of-running-openxy)
+   - [Detailed Instructions on Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#rdetailed-instruction-on-running-openxy)
+* Explanation of individual Graphical User Interfaces (GUIs)
+   - [MainGUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#maingui)
+   - [Advanced Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings)
+   - [ROI Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#roi-settings)
+   - [Microscope Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#microscope-settings)
+   - [PC Calibration GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#pc-calibration)
+   - [Output Plotting GUI)(https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
 
 ###Overview of Running OpenXY
 These are the basic steps of the analysis procedure:
