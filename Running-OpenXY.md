@@ -3,7 +3,7 @@ For installation instructions click [here](https://github.com/BYU-Microstructure
 ###Contents
 * Instructions:
    - [Overview of Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#overview-of-running-openxy)
-   - [Detailed Instructions on Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#detailed-instruction-on-running-openxy)
+   - [Detailed Instructions on Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#detailed-instructions-on-running-openxy)
 * Explanation of individual Graphical User Interfaces (GUIs)
    - [MainGUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#maingui)
    - [Advanced Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings)
