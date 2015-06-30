@@ -160,6 +160,7 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 
 ###PC Calibration
 Uses strain minimization on a number of selected points to correct the pattern center for each point in the scan. Allows for a couple plane fitting options.
+![Pattern Center Calibration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/PCGUI.PNG)
 
 1. **Image Toolbar:** Controls for manipulating the plots. Tools for rotation, panning, zoom in and zoom out, respectively.
 2. **IQ Map:** Plot of image quality for entire scan. Shows calibration points once selected.
@@ -172,3 +173,8 @@ Uses strain minimization on a number of selected points to correct the pattern c
    * Naive Plane Fit:
    * PC Data Fit:
    * None:
+9. **Save and Close:** Select once calibration is completed to continue analysis. If no calibration exists, it will prompt to continue without calibration, return to the PC Calibration menu, or cancel and return to MainGUI. 
+10. **Load PCCalc:** Opens a window to select an AnalysisParams_...mat results file with PC Calibration Data for the same scan. Allows the user to skip the time-intensive calibration procedure if repeating an analysis. Note that the GUI checks for compatibility between the selected scan file and the scan currently being analyzed. If successfully loaded, the user will be able to modify the Plane Fit Type and see the plots as normal.
+11. **Save PCCal Results to Settings:** Saves entire calibration to results structure to be loaded by a subsequent analysis (10). Saves to Settings.PCCal structure. 
+
+
