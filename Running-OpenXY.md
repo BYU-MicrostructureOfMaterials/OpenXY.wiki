@@ -24,16 +24,17 @@ These instructions assume a basic understanding of Matlab functionality.
 5. Change microscope settings
    * Open microscope settings from Settings|Microscope Settings menu (or press Cntl+M).
    * Change microscope settings to match the the scan.
+   * For more information on microscope settings click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#microscope-settings)
 6. Change Calculation Preferences
    * Open advanced settings from Settings|Advanced Settings (or press Cntl+A).
-   * For more info on the advanced settings menu click here:
    * To change Reference Pattern type use the "Reference Image Type" dropdown:
      - Simulated: Uses kinematically simulated reference patterns to obtain absolute stress and stress data
      - Real-Grain Ref: Uses a real pattern automatically selected from a central portion of each grain
      - Real-Single Ref: Uses a real pattern manually selected by user by image index (In "Ref Image Index" box).
+   * For more info on the advanced settings menu click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings)
 7. Change ROI/Image Preferences
    * Open ROI settings menu from Settings|ROI Settings (or press Cntl+R)
-   * For more info on the ROI Settings menu click here
+   * For more info on the ROI Settings menu click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#roi-settings)
 8. Select Scan Type
    * Use "Scan Type" dropdown menu on MainGUI
    * Both Square and Hexagonal scans supported
@@ -50,7 +51,7 @@ These instructions assume a basic understanding of Matlab functionality.
    * Select 1 core to disable parallel processing, and select more cores for faster calculation time
 11. Enable/Disable Pattern Center Calibration
    * Check the "PC Calibration" checkbox on MainGUI to enable PC Calibration
-   * For more info on PC Calibration click here
+   * For more info on PC Calibration click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#pc-calibration)
 12. Enable/Disable Display Shifts
    * Check the "Display Shifts" box to enable output of Strain Tensor to command window through each cross-correlation iteration
 13. Run OpenXY
@@ -59,7 +60,7 @@ These instructions assume a basic understanding of Matlab functionality.
 14. Display Results
    * The Output Plotting window will appear upon completion of the analysis
    * Generate plots from list of available parameters
-   * For more info on Output Plotting click here
+   * For more info on Output Plotting click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
 
 ###MainGUI
 ![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MainGUI.PNG)
