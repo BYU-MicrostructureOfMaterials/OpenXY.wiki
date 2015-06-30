@@ -10,7 +10,7 @@ For installation instructions click [here](https://github.com/BYU-Microstructure
    - [ROI Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#roi-settings)
    - [Microscope Settings GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#microscope-settings)
    - [PC Calibration GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#pc-calibration)
-   - [Output Plotting GUI)(https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
+   - [Output Plotting GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
 
 ###Overview of Running OpenXY
 These are the basic steps of the analysis procedure:
