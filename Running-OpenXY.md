@@ -148,3 +148,27 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 11. **Cancel:** Discards all changes and returns to MainGUI
 12. **Refresh Filtered Image:** Re-applies filter settings (8) and (9) to (2)
 13. **Update ROIs:** Displays ROIs on (2) and (3).
+
+##Microscope Settings
+![Microscope Settings](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MicroscopeSettings.PNG)
+
+1. **Accel Voltage:**
+2. **Sample Tilt:**
+3. **Sample Azimuthal:**
+4. **Camera Elevation (deg):**
+5. **Camera Azimuthal (deg):**
+
+###PC Calibration
+Uses strain minimization on a number of selected points to correct the pattern center for each point in the scan. Allows for a couple plane fitting options.
+
+1. **Image Toolbar:** Controls for manipulating the plots. Tools for rotation, panning, zoom in and zoom out, respectively.
+2. **IQ Map:** Plot of image quality for entire scan. Shows calibration points once selected.
+3. **Pattern Center:** Plot of pattern center (blue circle) and new pattern center (green) once calibrated. Fit planes are also used plotted when selected.
+4. **Select Points:** Opens a duplicate plot of (2) to select the calibration points. For 2D scans a minimum of 3 points must be selected. Select points using either mouse button. Use RETURN or right-click the last point to save the calibration points. Re-selecting the points will erase all previously selected points. For best results select points with high image quality evenly distributed over the entire scan.
+5. **Calibrate:** Runs strain-minimization calibration on each of the calibration points. Runs in parallel when enabled. 
+6. **Save, Close and Run After Calibration:** Check before calibrating (5) to automatically continue on to cross-correlation analysis after calibration is complete.
+7. **Screen Size:** Size of the phosphor screen in microns. Used only to calculate the Naive Plane Fit.
+8. **Plane Fit Type:** 3 options
+   * Naive Plane Fit:
+   * PC Data Fit:
+   * None:
