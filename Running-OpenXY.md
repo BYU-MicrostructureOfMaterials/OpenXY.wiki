@@ -127,8 +127,8 @@ These instructions assume a basic understanding of Matlab functionality.
 13. **Cancel:** Discards all changes and returns to MainGUI
 
 ###ROI Settings
-![ROI Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/ROISettings.PNG)
 The ROI Settings menu can only be opened once a scan file and first image have been selected in MainGUI
+![ROI Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/ROISettings.PNG)
 
 1. **Original Image:** Original EBSD image without any filters or alterations. Will be cropped to a square.
 2. **Filtered Image:** EBSD image after filter values (9) are applied. Can be refreshed using (12)
@@ -165,7 +165,7 @@ Uses strain minimization on a number of selected points to correct the pattern c
 1. **Image Toolbar:** Controls for manipulating the plots. Tools for rotation, panning, zoom in and zoom out, respectively.
 2. **IQ Map:** Plot of image quality for entire scan. Shows calibration points once selected.
 3. **Pattern Center:** Plot of pattern center (blue circle) and new pattern center (green) once calibrated. Fit planes are also used plotted when selected.
-4. **Select Points:** Opens a duplicate plot of (2) to select the calibration points. For 2D scans a minimum of 3 points must be selected. Select points using either mouse button. Use RETURN or right-click the last point to save the calibration points. Re-selecting the points will erase all previously selected points. For best results select points with high image quality evenly distributed over the entire scan.
+4. **Select Points:** Opens a duplicate plot of (2) to select the calibration points. For 2D scans a minimum of 3 points must be selected. Only 1 point is required for line scans. Select points using either mouse button. Use RETURN or right-click the last point to save the calibration points. Re-selecting the points will erase all previously selected points. For best results select points with high image quality evenly distributed over the entire scan.
 5. **Calibrate:** Runs strain-minimization calibration on each of the calibration points. Runs in parallel when enabled. 
 6. **Save, Close and Run After Calibration:** Check before calibrating (5) to automatically continue on to cross-correlation analysis after calibration is complete.
 7. **Screen Size:** Size of the phosphor screen in microns. Used only to calculate the Naive Plane Fit.
@@ -178,3 +178,25 @@ Uses strain minimization on a number of selected points to correct the pattern c
 11. **Save PCCal Results to Settings:** Saves entire calibration to results structure to be loaded by a subsequent analysis (10). Saves to Settings.PCCal structure. 
 
 
+###Output Plotting
+Generates several plots for displaying results from OpenXY
+![Output Plotting](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/blob/NewGUI/Documentation/OutputPlotting.PNG)
+
+1. **Load HROIM Output:** File name and path of AnalysisParams_...mat results file being analyzed. Selected using (5).
+2. **Calculated:** List of parameters being analyzed. Selected using (6) and (7). Double-click to remove parameters and any corresponding components in (3).
+3. **Components:** Individual components (plots) of calculated parameters listed in (2). Double-click to remove from the list.
+4. **Plot Selected:** Plot all selected calculations (2) and their corresponding components (3)
+5. **Select Results File:** Opens a window to select an AnalysisParams_...mat results file. Must contain the Settings structure. Must contain analysis_params structure to plot dislocation density. Will auto-detect line scans and add options to generate line-scan-specific plots.
+6. **Available for Calculation:** Drop-down menu with all available plots:
+   * Strain: Generates 6 plots of individual strain components
+   * Dislocation Density: Generates 4 plots of dislocation density: 3 plots of individual components and 1 total.
+   * Split Dislocation Density: 
+   * Tetragonality: Not currently available
+   * Line Scan Plots: Generates line plots of individual strain components and a separate plot of tetragonality. 
+7. **Add to Plotted Measures:** Adds currently selected calculation in (6) to (2) and (3)
+8. **Strain Min:** Minimum value of strain axis in strain plots
+9. **Strain Max:** Maximum value of strain axis in strain plots
+10. **Show Grain Boundaries:** 
+11. **Dislo Min:** Minimum value of the dislocation axis in dislocation density plots
+12. **Dislo Max:** Maximum value of the dislocation axis in dislocation density plots
+13. **Set Dislocation Defaults:** Calculates (11) and (12) based on data.
