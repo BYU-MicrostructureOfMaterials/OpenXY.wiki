@@ -165,11 +165,12 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 ##Microscope Settings
 ![Microscope Settings](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MicroscopeSettings.PNG)
 
-1. **Accel Voltage:**
-2. **Sample Tilt:**
-3. **Sample Azimuthal:**
-4. **Camera Elevation (deg):**
-5. **Camera Azimuthal (deg):**
+1. **Accel Voltage:** The strength of the electron beam set by the user in the SEM, in KeV.​
+2. **Sample Tilt:** The inclination of sample surface with respect to the perpendicular to the electron beam. 70 deg is considered ideal for EBSP collection. The angle is converted to radians when stored in the code.
+3. **Sample Azimuthal:** The anticlockwise angle between the positive x-axis of the phosphorus screen and the projection of the normal vector of the sample onto the xy plane of the phosphorus screen.
+4. **Camera Elevation (deg):** The inclination of the camera normal to the horizontal. 
+5. **Camera Azimuthal (deg):** The anticlockwise angle between the positive x-axis of the phosphorus screen and the projection of the normal vector of the camera onto the xy plane of the phosphorus screen.
+
 
 ###PC Calibration
 Uses strain minimization on a number of selected points to correct the pattern center for each point in the scan. Allows for a couple plane fitting options.
