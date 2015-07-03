@@ -1,0 +1,1 @@
+![OpenXY Flow Chart](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/OpenXY%20FlowChart.png)
