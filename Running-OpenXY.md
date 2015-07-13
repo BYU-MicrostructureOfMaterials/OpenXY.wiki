@@ -184,9 +184,9 @@ Uses strain minimization on a number of selected points to correct the pattern c
 6. **Save, Close and Run After Calibration:** Check before calibrating (5) to automatically continue on to cross-correlation analysis after calibration is complete.
 7. **Screen Size:** Size of the phosphor screen in microns. Used only to calculate the Naive Plane Fit.
 8. **Plane Fit Type:** 3 options
-   * Naive Plane Fit:
-   * PC Data Fit:
-   * None:
+   * Naive Plane Fit: The calibrated points are averaged to approximate the location of the scan. The relative position of each scan point is determined using the sample tilt and the X and Y coordinates of the scan at the face value.
+   * PC Data Fit: The calibrated points are used to fit a plane mapping the X and Y coordinates from the EBSD collection software to the pattern center at each point in a least squares sense. This method is not advisable except for very large scans due to the large amount of scatter in our PC calibration method.
+   * None: The calibrated points are averaged to approximate the location of the scan. Each scan point is assumed to lie precisely at this location. This method is useful for very small scans or for scans that relied on the rastering of the stage and not the beam.
 9. **Save and Close:** Select once calibration is completed to continue analysis. If no calibration exists, it will prompt to continue without calibration, return to the PC Calibration menu, or cancel and return to MainGUI. 
 10. **Load PCCalc:** Opens a window to select an AnalysisParams_...mat results file with PC Calibration Data for the same scan. Allows the user to skip the time-intensive calibration procedure if repeating an analysis. Note that the GUI checks for compatibility between the selected scan file and the scan currently being analyzed. If successfully loaded, the user will be able to modify the Plane Fit Type and see the plots as normal.
 11. **Save PCCal Results to Settings:** Saves entire calibration to results structure to be loaded by a subsequent analysis (10). Saves to Settings.PCCal structure. 
