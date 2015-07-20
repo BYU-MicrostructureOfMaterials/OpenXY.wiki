@@ -180,16 +180,18 @@ Uses strain minimization on a number of selected points to correct the pattern c
 2. **IQ Map:** Plot of image quality for entire scan. Shows calibration points once selected.
 3. **Pattern Center:** Plot of pattern center (blue circle) and new pattern center (green) once calibrated. Fit planes are also used plotted when selected.
 4. **Select Points:** Opens a duplicate plot of (2) to select the calibration points. For 2D scans a minimum of 3 points must be selected. Only 1 point is required for line scans. Select points using either mouse button. Use RETURN or right-click the last point to save the calibration points. Re-selecting the points will erase all previously selected points. For best results select points with high image quality evenly distributed over the entire scan.
-5. **Calibrate:** Runs strain-minimization calibration on each of the calibration points. Runs in parallel when enabled. 
-6. **Save, Close and Run After Calibration:** Check before calibrating (5) to automatically continue on to cross-correlation analysis after calibration is complete.
-7. **Screen Size:** Size of the phosphor screen in microns. Used only to calculate the Naive Plane Fit.
-8. **Plane Fit Type:** 3 options
+5. **Calibrate:** Runs strain-minimization calibration on each of the calibration points. Runs in parallel when enabled.
+6. **Read PC from TIFF:** Enabled only if a custom .tiff tag with PC info is detected in the first image (inside of MainGUI.m). Reads PC data for each point from the image. May be used instead of strain-minimization calibration.
+7. **Save, Close and Run After Calibration:** Check before calibrating (5) to automatically continue on to cross-correlation analysis after calibration is complete.
+8. **Screen Size:** Size of the phosphor screen in microns. Used only to calculate the Naive Plane Fit.
+9. **Plane Fit Type:** 3 options
    * Naive Plane Fit: The calibrated points are averaged to approximate the location of the scan. The relative position of each scan point is determined using the sample tilt and the X and Y coordinates of the scan at the face value.
    * PC Data Fit: The calibrated points are used to fit a plane mapping the X and Y coordinates from the EBSD collection software to the pattern center at each point in a least squares sense. This method is not advisable except for very large scans due to the large amount of scatter in our PC calibration method.
+   * From TIFF: Uses the values read from TIFF images. Only enabled after (6) is run.
    * None: The calibrated points are averaged to approximate the location of the scan. Each scan point is assumed to lie precisely at this location. This method is useful for very small scans or for scans that relied on the rastering of the stage and not the beam.
-9. **Save and Close:** Select once calibration is completed to continue analysis. If no calibration exists, it will prompt to continue without calibration, return to the PC Calibration menu, or cancel and return to MainGUI. 
-10. **Load PCCalc:** Opens a window to select an AnalysisParams_...mat results file with PC Calibration Data for the same scan. Allows the user to skip the time-intensive calibration procedure if repeating an analysis. Note that the GUI checks for compatibility between the selected scan file and the scan currently being analyzed. If successfully loaded, the user will be able to modify the Plane Fit Type and see the plots as normal.
-11. **Save PCCal Results to Settings:** Saves entire calibration to results structure to be loaded by a subsequent analysis (10). Saves to Settings.PCCal structure. 
+10. **Save and Close:** Select once calibration is completed to continue analysis. If no calibration exists, it will prompt to continue without calibration, return to the PC Calibration menu, or cancel and return to MainGUI. 
+11. **Load PCCalc:** Opens a window to select an AnalysisParams_...mat results file with PC Calibration Data for the same scan. Allows the user to skip the time-intensive calibration procedure if repeating an analysis. Note that the GUI checks for compatibility between the selected scan file and the scan currently being analyzed. If successfully loaded, the user will be able to modify the Plane Fit Type and see the plots as normal.
+12. **Save PCCal Results to Settings:** Saves entire calibration to results structure to be loaded by a subsequent analysis (10). Saves to Settings.PCCal structure. 
 
 
 ###Output Plotting
