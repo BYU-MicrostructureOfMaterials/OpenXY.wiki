@@ -3,7 +3,7 @@ A detailed walk-through of running OpenXY on a real scan
 A \OpenXY... references refers to files within your local OpenXY directory, usually inside of C:\Users\[UserName]\Documents\GitHub\ for Windows users
 
 1. Install OpenXY (for installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY))
-2. Open and run \OpenXY\Code\RunOpenXY.m in Matlab (Opens [MainGUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#maingui)
+2. Open and run \OpenXY\Code\RunOpenXY.m in Matlab (Opens [MainGUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#maingui))
 3. **Select Scan File:** Click "Select Scan File" and select \OpenXY\Data Sample (Steel)\Steel-Ferrite-Martensite 40000X w 1x1 Pats.ang
 4. **Select First Image:** Click "Select First Image" and select \OpenXY\Data Sample (Steel)\Steel-Ferrite-Martensite 40000X w 1x1 Pats\Steel Ferrite-Martensite 40000X w 1x1 Pats_x0y0.jpg. Should open within scan file directory.
 5. **Select Output File:** Click "Select Output File" and select \OpenXY\Data Sample (Steel)\[Your choice]
