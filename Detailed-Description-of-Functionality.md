@@ -22,4 +22,4 @@ GND density is calculated in DislocationDensityCalculate.m which calls CalcF.m d
 
 
 #####Algorithm for Simulated Reference Pattern Cross Correlation
-![OpenXY, Simulated Pattern Algorithm](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/SimPatternAlgorithm.png)
+![OpenXY, Simulated Pattern Algorithm](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/SimPatternAlgorithm.png)
