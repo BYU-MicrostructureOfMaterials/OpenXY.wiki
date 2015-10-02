@@ -75,7 +75,7 @@ These instructions assume a basic understanding of Matlab functionality.
    * For more info on Output Plotting click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
 
 ###MainGUI
-![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MainGUI.PNG)
+![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/MainGUI.PNG)
 
 1. **Select Scan File:** Opens a window to select a .ang or .ctf fie. Automatically checks for the corresponding grain or .cpr file. Will display a warning message if none is found.
 2. Once a file is selected using (1), the name of the scan file is displayed
@@ -110,7 +110,7 @@ These instructions assume a basic understanding of Matlab functionality.
 26. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click here.
 
 ###Advanced Settings
-![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/Advanced.PNG)
+![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Advanced.PNG)
 
 1. **Reference Image Type:** Specifies the type and location of the reference images used in the cross-correlation analysis
    * Simulated: Kinematically simulated patterns. Allows for absolute strain measurement.
@@ -141,7 +141,7 @@ These instructions assume a basic understanding of Matlab functionality.
 
 ###ROI Settings
 The ROI Settings menu can only be opened once a scan file and first image have been selected in MainGUI
-![ROI Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/ROISettings.PNG)
+![ROI Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/ROISettings.PNG)
 
 1. **Original Image:** Original EBSD image without any filters or alterations. Will be cropped to a square.
 2. **Filtered Image:** EBSD image after filter values (9) are applied. Can be refreshed using (12)
@@ -163,7 +163,7 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 13. **Update ROIs:** Displays ROIs on (2) and (3).
 
 ##Microscope Settings
-![Microscope Settings](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/MicroscopeSettings.PNG)
+![Microscope Settings](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/MicroscopeSettings.PNG)
 
 1. **Accel Voltage:** The strength of the electron beam set by the user in the SEM, in KeV.​
 2. **Sample Tilt:** The inclination of sample surface with respect to the perpendicular to the electron beam. 70 deg is considered ideal for EBSP collection. The angle is converted to radians when stored in the code.
@@ -196,7 +196,7 @@ Uses strain minimization on a number of selected points to correct the pattern c
 
 ###Output Plotting
 Generates several plots for displaying results from OpenXY
-![Output Plotting](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/blob/NewGUI/Documentation/OutputPlotting.PNG)
+![Output Plotting](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/OutputPlotting.PNG)
 
 1. **Load HROIM Output:** File name and path of AnalysisParams_...mat results file being analyzed. Selected using (5).
 2. **Calculated:** List of parameters being analyzed. Selected using (6) and (7). Double-click to remove parameters and any corresponding components in (3).
