@@ -18,8 +18,8 @@ The following two pages detail the main flow for the calculations of F for the r
 GND density is calculated in DislocationDensityCalculate.m which calls CalcF.m directly to determine the elastic distortion gradient between neighboring points in the two directions of the scan. From this it forms the available components of the Nye tensor, and an estimated bulk dislocation density.
 
 #####Algorithm for Real Reference Pattern Cross Correlation
-![OpenXY, Real Pattern Algorithm](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/blob/NewGUI/Documentation/RealPatternAlgorithm.png)
+![OpenXY, Real Pattern Algorithm](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/RealPatternAlgorithm.png)
 
 
 #####Algorithm for Simulated Reference Pattern Cross Correlation
-![OpenXY, Simulated Pattern Algorithm](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/blob/NewGUI/Documentation/SimPatternAlgorithm.png)
+![OpenXY, Simulated Pattern Algorithm](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/SimPatternAlgorithm.png)
