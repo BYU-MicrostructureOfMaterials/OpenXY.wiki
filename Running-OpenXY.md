@@ -26,7 +26,7 @@ These instructions assume a basic understanding of Matlab functionality.
 
 1. Open and Run RunOpenXY.m (calls MainGUI.m) in Matlab (accept any prompt to change folder)
 2. Select the scan file (.ang or .ctf)
-   * If a .ang file is selected, OpenXY attempts to find a grain file (.txt) with the same name in the same directory. If none is found, it will prompt the user to select the grain file.
+   * If a .ang file is selected, OpenXY attempts to find a Type I grain file (.txt) with the same name in the same directory. If none is found, it will prompt the user to select the grain file. Currently only Type I grain files are supported.  
    * If a .ctf file is selected, OpenXY attempts to find a .cpr file with the same name in the same directory. If none is found, it will cause an error.
 3. Select the first image in the scan
    * All images files supported by the Matlab imread.m function are supported by OpenXY. This includes .jpg, .tiff, .bmp, .png, and .gif formats.
