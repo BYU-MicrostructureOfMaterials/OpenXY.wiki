@@ -15,6 +15,7 @@ OpenXY has the following analysis functions
 ## System Requirements
 - Matlab is required. Version 2014b or higher recommended. (Compiled version to be released at a later date)
 - Parallel Computing Toolbox Required (This requirement may be made optional in future releases)
+- Image Processing Toolbox Required (This requirement may be made optional in future releases)
 - Multi-core processor (high-end i7 processor) recommended
 - Minimum of 8 GB of RAM recommended
 
