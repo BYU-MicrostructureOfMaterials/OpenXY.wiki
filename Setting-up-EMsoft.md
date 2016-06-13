@@ -1,15 +1,14 @@
-# Running EMsoft with OpenXY for Macs
-## _**Download or compile the code**_
+##_**Download or compile the code**_
 1. Download the binary files: http://muri.materials.cmu.edu/?p=858  
    NOTE: There is also a link to an instruction manual towards the top of the page.
 
    OR download the code from GitHub: https://github.com/marcdegraef/EMsoft
-## _**Download Additional Software**_
+##_**Download Additional Software**_
 1. XCode is the preferred text editing app (do not use the default "TextEdit").
    a. https://developer.apple.com/xcode/download/ 
 2. The HDF5 viewer allows you to edit and view the output '.h5' and '.xtal' files.
    a. http://www.hdfgroup.org/products/java/release/download.html
-## _**Create Folder Structure**_
+##_**Create Folder Structure**_
 1. Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."
 
    Copy all of the downloaded or compiled code into the "EMsoft" folder.
@@ -17,7 +16,7 @@
    Inside EMdata, create a folder named XtalFolder.
 
    NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  The XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.
-## _**Environment Variables**_
+##_**Environment Variables**_
 1. json file:
    a. Open Terminal
    b. Navigate to the EMsoft/bin folder using the following command, intersting the path to the folders created in Step 3a (see example in the figure below).
