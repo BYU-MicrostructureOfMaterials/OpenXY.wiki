@@ -1,6 +1,12 @@
 ##_**Download or compile the code**_
    * Download the binary files: http://muri.materials.cmu.edu/?p=858  
-   NOTE: There is also a link to an instruction manual towards the top of the page.
+   NOTE: There is also a link to an instruction manual towards the top of the page.   
+
+***   
+
+![EMsoft website](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/website.png)   
+
+***
 
    OR download the code from GitHub: https://github.com/marcdegraef/EMsoft
 ##_**Download Additional Software**_
@@ -10,11 +16,29 @@
      * http://www.hdfgroup.org/products/java/release/download.html   
 
 ##_**Create Folder Structure**_   
-   * Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."
+   * Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."   
 
-   Copy all of the downloaded or compiled code into the "EMsoft" folder.
+***
 
-   Inside EMdata, create a folder named XtalFolder.
+![EMsoft outer folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoft_outer_Folder_copy.png)   
+
+***
+
+   Copy all of the downloaded or compiled code into the "EMsoft" folder.   
+
+***
+
+![EMsoft folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoft_Folder_copy.png) 
+
+***
+  
+   Inside EMdata, create a folder named XtalFolder.   
+
+***
+
+![EMdata folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMdata_folder_copy.png)   
+
+***
 
    NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  The XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.
 ##_**Environment Variables**_
@@ -24,7 +48,19 @@
    **cd /Users/[USER]/[PATH]/[TO]/[EMSOFT]/EMsoft/bin**   
      * In the Terminal window, type the following command to run the EMsoftinit program.  This creates the configuration file inside the "[home].config/EMsoft" folder.
 
-       * Follow the prompts to complete the file.  Below is a template preview:
+***
+
+![EMsoftinit](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoftinit.png)
+
+***
+   
+   * Follow the prompts to complete the file.  Below is a template preview:   
+
+***
+
+![json](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/json_file.png)
+
+***
 
    * Finding the hidden [home].config folder
       * Enter the following command in the Terminal window to show hidden files in Finder:   
@@ -40,3 +76,6 @@
        **/Some/absolute/path/EMsoft/bin**   
      * Click ^X (control-X) then 'Y' then return to save it.
 
+***
+
+![etc_path](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/etc_path.png)
