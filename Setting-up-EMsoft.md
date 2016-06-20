@@ -78,4 +78,27 @@
 
 ***
 
-![etc_path](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/etc_path.png)
+![etc_path](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/etc_path.png)   
+
+***
+
+##_**Use EMsoft with OpenXY**_   
+   * Create the Monte Carlo Simulation and Master Pattern before using OpenXY.   
+   * How to enable EMsoft (create and use dynamic simulations) while using OpenXY   
+    * Run MainGUI, click on the material drop down menu on the right side and select your material from the list.   
+
+***
+
+![Select_Material](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Select_Material.png)
+
+***
+   
+   * Also in MainGUI, click on the Settings drop down menu
+   * Click on Advanced Settings, and in the top drop down menu called 'Reference Image Type', select 'Simulated-Dyanmic'.  At the bottom of the menu, click 'Save & Close'.
+
+***
+
+![OpenXY](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/OpenXY.png)
+
+***
+
