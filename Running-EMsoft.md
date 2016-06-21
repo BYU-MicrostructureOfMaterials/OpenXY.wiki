@@ -16,3 +16,44 @@
  
 ***
 
+   * Right click on the file and select 'Get Info'.  Rename each file so it contains the material name and is saved as a '.nml' file.  For example, change 'EMMCOpenCL.template' to 'EMMCOpenCL_material.nml'.  Hit enter and select 'Use.nml' in the pop-up window.  Also in the 'Get Info' window, half way down click on 'Open With' and select XCode.   
+
+***
+
+![Get_Info_Copy](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Get_Info_Copy.png)
+
+![Use_nml](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Use_nml.png)
+
+***
+
+   * Create the euler angle file (defines orientation)   
+      * Create a text document in XCode and name it 'material_euler.txt'.  Follow this template, subbing in the needed angles.  Save it in the EMdata folder.
+
+***
+
+![Euler Angles](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Euler%20Angles.png)
+
+***
+
+   * Edit the '.nml' files to match your file names and settings   
+      * _**Important**_ - the naming system for each file is very important.  First, make sure that each '.nml' file is named correctly, meaning that is follows the pattern explained above (EMMCOpenCL_material.nml, EMEBSDmaster_material.nml ,EMEBSD_material.nml).   
+      * Change the file and output names on the corresponding lines in each file (the line above each of the below mentioned lines explains which name is needed):   
+         * **EMMCOpenCL (lines 5, 38)**   
+         * **EMEBSDmaster (lines 7, 9)**   
+         * **EMEBSD (lines 21, 25, 27, 29)**   
+      * Also edit the needed microscope settings.
+   * Run the Monte Carlo code (takes about 1 hour 15 minutes for 1e9 electrons on Macbook Pro)
+      * In the terminal type: **cd /some/absolute/path/EMdata**
+      * To run the code, type: **_EMMCOpenCL EMMCOpenCL_material.nml_**
+
+***
+
+![EMMCOpenCL](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMMCOpenCL.png)
+
+***
+
+   * Run the code to produce a master pattern (takes about 4 minutes on MacbookPro)
+      * In the same directory as above, type: _**EMEBSDmaster EMEBSDmaster_material.nml**_
+   * Run the code to produce simulated pattern (Takes a couple of seconds)
+      * Still in the same directory as above, type: _**EMEBSD EMEBSD_material.nml**_
+   * **Note:** Inside the EMsoft folder, there is a subfolder named 'manuals'.  Click on that to get to the documentation for all of the EMsoft programs.
