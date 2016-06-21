@@ -6,6 +6,6 @@
 
 ![NewMaterialGUI_1](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/NewMaterialGUI_1.png)
 
-***
-
 ![NewMaterialGUI_2](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/NewMaterialGUI_2.png)
+
+***
