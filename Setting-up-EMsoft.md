@@ -44,7 +44,7 @@
 ##_**Environment Variables**_
    *  json file:
      * Open Terminal
-     * Navigate to the EMsoft/bin folder using the following command, intersting the path to the folders created in Step 3a (see example in the figure below).   
+     * Navigate to the EMsoft/bin folder using the following command, inserting the path to the folders made above in _Create Folder Structure_ (see example in the figure below).   
    **cd /Users/[USER]/[PATH]/[TO]/[EMSOFT]/EMsoft/bin**   
      * In the Terminal window, type the following command to run the EMsoftinit program.  This creates the configuration file inside the "[home].config/EMsoft" folder.
 
