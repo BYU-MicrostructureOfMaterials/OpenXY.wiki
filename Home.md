@@ -20,4 +20,3 @@ OpenXY has the following analysis functions
 - Minimum of 8 GB of RAM recommended
 
 
-
