@@ -81,3 +81,5 @@
 ![etc_path](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/etc_path.png)   
 
 ***
+
+* EMsoft is now ready for use.  See the "Running EMsoft" page on this wiki to learn how to use the software.
