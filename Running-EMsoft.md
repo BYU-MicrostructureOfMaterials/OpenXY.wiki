@@ -77,3 +77,5 @@
 ![OpenXY](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/OpenXY.png)
 
 ***
+
+* OpenXY is now ready to use dynamically simulated images.  See the OpenXY documentation in this wiki to learn how to continue the cross correlation analysis.
