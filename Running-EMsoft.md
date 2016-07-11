@@ -4,7 +4,15 @@
       **EMmkxtal**   
       * Follow the prompts and input all of the crystal structure information   
       * Save the file as 'material.xtal' (i.e. Al.xtal.  Follow this pattern for every file).   
-         * **NOTE:** See the 'Supplemental Programs' documentation to learn how to use the New Material GUI if your material name is not already in OpenXY.   
+         * You can see the list of usable material names here in the MainGUI of OpenXY.   
+
+***   
+
+![Select_Material](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Select_Material.png)   
+   * **NOTE:** See the 'Supplemental Programs' documentation to learn how to use the New Material GUI if your material name is not already in OpenXY.   
+
+***
+
    * Create the '.nml' files by using a template.  To create a template, open up the terminal, change directories to your EMdata folder (cd /direct/path/EMdata) and create the corresponding template by typing one of the following bolded and italicized commands:   
    Monte Carlo file: _**EMMCOpenCL -t**_   
    Master file: _**EMEBSDmaster -t**_   
