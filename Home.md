@@ -18,5 +18,4 @@ OpenXY has the following analysis functions
 - Image Processing Toolbox Required (This requirement may be made optional in future releases)
 - Multi-core processor (high-end i7 processor) recommended
 - Minimum of 8 GB of RAM recommended
-
-
+- Mac (OS X Yosemite or newer) needed to create dynamically simulated images using EMsoft
