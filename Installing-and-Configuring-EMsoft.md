@@ -62,7 +62,7 @@
 
 ***
 
-   * Finding the hidden [home].config folder
+   * Finding the hidden [home].config folder (only needed for edits made to .json file after creation)
       * Enter the following command in the Terminal window to show hidden files in Finder:   
          **defaults write com.apple.finder AppleShowAllFiles YES**   
       * Go to your home folder and locate the .config folder.  It will show up in washed-out text (signifying that it is a hidden folder).
