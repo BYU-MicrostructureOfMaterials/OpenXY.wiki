@@ -4,7 +4,7 @@
 ## Capabilities
 OpenXY has the following analysis functions
 - Perform HR-EBSD cross-correlation analysis to achieve higher-accuracy orientations
-- Use real or kinematically simulated reference patterns
+- Use real, kinematically, or dynamically simulated reference patterns
 - Works for single and multi-grain scans
 - Calculate geometrically necessary dislocation (GND) content
 - Use strain-minimization pattern-center calibration to improve pattern-center accuracy
