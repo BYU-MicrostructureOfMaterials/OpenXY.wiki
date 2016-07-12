@@ -1,4 +1,4 @@
-##_**Test to make sure EMsoft works independent of OpenXY**_   
+## Test to make sure EMsoft works independent of OpenXY   
    * Create the xtal material file   
       * Enter the following into the Terminal to launch the xtal file generator:   
       **EMmkxtal**   
@@ -66,7 +66,7 @@
       * Still in the same directory as above, type: _**EMEBSD EMEBSD_material.nml**_
    * **Note:** Inside the EMsoft folder, there is a subfolder named 'manuals'.  Click on that to get to the documentation for all of the EMsoft programs.
 
-##_**Use EMsoft with OpenXY**_   
+## Use EMsoft with OpenXY  
    * Create the Monte Carlo Simulation and Master Pattern before using OpenXY.   
    * How to enable EMsoft (create and use dynamic simulations) while using OpenXY   
     * Run MainGUI, click on the material drop down menu on the right side and select your material from the list.   
