@@ -82,4 +82,4 @@
 
 ***
 
-* EMsoft is now ready for use.  See the "Running EMsoft" page on this wiki to learn how to use the software.
+* EMsoft is now ready for use.  See the [Running EMsoft] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-EMsoft#test-to-make-sure-emsoft-works-independent-of-openxy) page on this wiki to learn how to use the software.
