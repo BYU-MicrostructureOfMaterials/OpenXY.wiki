@@ -1,9 +1,9 @@
-##_**Test if EMsoft works independent of OpenXY**_   
+##_**Test to make sure EMsoft works independent of OpenXY**_   
    * Create the xtal material file   
       * Enter the following into the Terminal to launch the xtal file generator:   
       **EMmkxtal**   
       * Follow the prompts and input all of the crystal structure information   
-      * Save the file as 'material.xtal' (i.e. Al.xtal.  Follow this pattern for every file by subbing out 'material' for the name).   
+      * Save the file as 'material.xtal' (i.e. Al.xtal.  Follow this pattern for every file).   
          * You can see the list of usable material names here in the MainGUI of OpenXY.   
 
 ***   
