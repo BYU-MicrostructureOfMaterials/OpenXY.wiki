@@ -1,4 +1,4 @@
-##_**Test to make sure EMsoft works independent of OpenXY**_   
+##_**Test if EMsoft works independent of OpenXY**_   
    * Create the xtal material file   
       * Enter the following into the Terminal to launch the xtal file generator:   
       **EMmkxtal**   
