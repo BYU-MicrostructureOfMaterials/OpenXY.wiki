@@ -1,4 +1,4 @@
-##_**Download or compile the code**_
+## Download or compile the code
    * Download the binary files: http://muri.materials.cmu.edu/?p=858  
    NOTE: There is also a link to an instruction manual towards the top of the page.   
 
@@ -9,13 +9,13 @@
 ***
 
    OR download the code from GitHub: https://github.com/marcdegraef/EMsoft
-##_**Download Additional Software**_
+## Download Additional Software
    * XCode is the preferred text editing app (do not use the default "TextEdit").
      * https://developer.apple.com/xcode/download/ 
    * The HDF5 viewer allows you to edit and view the output '.h5' and '.xtal' files.
      * http://www.hdfgroup.org/products/java/release/download.html   
 
-##_**Create Folder Structure**_   
+## Create Folder Structure   
    * Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."   
 
 ***
@@ -41,7 +41,7 @@
 ***
 
    NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  The XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.
-##_**Environment Variables**_
+## Environment Variables
    *  json file:
      * Open Terminal
      * Navigate to the EMsoft/bin folder using the following command, inserting the path to the folders made above in _Create Folder Structure_ (see example in the figure below).   
