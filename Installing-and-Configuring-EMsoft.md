@@ -8,7 +8,8 @@
 
 ***
 
-   OR download the code from GitHub: https://github.com/marcdegraef/EMsoft
+   OR download the code from GitHub: https://github.com/marcdegraef/EMsoft   
+   NOTE: Click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to see a brief description of EMsoft's functionality.
 ## Download Additional Software
    * XCode is the preferred text editing app (do not use the default "TextEdit").
      * https://developer.apple.com/xcode/download/ 
