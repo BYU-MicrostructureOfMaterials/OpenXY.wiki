@@ -23,3 +23,8 @@ GND density is calculated in DislocationDensityCalculate.m which calls CalcF.m d
 
 #####Algorithm for Simulated Reference Pattern Cross Correlation
 ![OpenXY, Simulated Pattern Algorithm](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/SimPatternAlgorithm.png)
+
+###EMsoft
+As described by its developers, "EMsoft is an open source package for the simulation of electron microscopy imaging and diffraction modalities. It consists of a library with core routines for crystallography, symmetry, dynamical scattering, Monte Carlo simulations, and so on, plus a series of programs for the different modalities."  OpenXY only uses EMsoft for the creation of the '.xtal' file, Monte Carlo simulation, Master pattern simulation and final EBSD pattern simulation.  The diagram below depicts how EMsoft and OpenXY work together.
+
+![OpenXY_EMsoft_Integration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/7d1a0412915d03bc7a4565820eeeeeb940925a8c/Documentation/OpenXY_EMsoft_Integration.jpg)
