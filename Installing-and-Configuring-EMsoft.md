@@ -1,3 +1,24 @@
+## What is EMsoft?
+   * Click [here] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to read a brief description of its functionality with OpenXY.
+
+## Create Folder Structure   
+   * Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."   
+
+***
+
+![EMsoft outer folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoft_outer_Folder_copy.png)   
+
+***
+
+   Inside EMdata, create a folder named XtalFolder.   
+
+***
+
+![EMdata folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMdata_folder_copy.png)   
+
+***
+
+   NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  The XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.   
 ## Download or compile the code
    * Download the binary files: http://muri.materials.cmu.edu/?p=858  
    NOTE: There is also a link to an instruction manual towards the top of the page.   
@@ -9,23 +30,8 @@
 ***
 
    OR download the code from GitHub: https://github.com/marcdegraef/EMsoft   
-   NOTE: Click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to see a brief description of EMsoft's functionality.
-## Download Additional Software
-   * XCode is the preferred text editing app (do not use the default "TextEdit").
-     * https://developer.apple.com/xcode/download/ 
-   * The HDF5 viewer allows you to edit and view the output '.h5' and '.xtal' files.
-     * http://www.hdfgroup.org/products/java/release/download.html   
-
-## Create Folder Structure   
-   * Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."   
-
-***
-
-![EMsoft outer folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoft_outer_Folder_copy.png)   
-
-***
-
-   Copy all of the downloaded or compiled code into the "EMsoft" folder.   
+   NOTE: Click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to see a brief description of EMsoft's functionality.   
+* Copy all of the downloaded or compiled code into the "EMsoft" folder.   
 
 ***
 
@@ -33,15 +39,13 @@
 
 ***
   
-   Inside EMdata, create a folder named XtalFolder.   
+## Download Additional Software
+   * XCode is the preferred text editing app (do not use the default "TextEdit").
+     * https://developer.apple.com/xcode/download/ 
+   * The HDF5 viewer allows you to edit and view the output '.h5' and '.xtal' files.
+     * http://www.hdfgroup.org/products/java/release/download.html   
 
-***
 
-![EMdata folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMdata_folder_copy.png)   
-
-***
-
-   NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  The XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.
 ## Environment Variables
    *  json file:
      * Open Terminal
