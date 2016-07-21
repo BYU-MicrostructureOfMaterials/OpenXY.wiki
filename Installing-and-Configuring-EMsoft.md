@@ -20,7 +20,7 @@
 
    NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  The XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.   
 ## Download or compile the code
-   * Download the binary files: http://muri.materials.cmu.edu/?p=858  
+   * Download the code: http://muri.materials.cmu.edu/?p=858  
    NOTE: There is also a link to an instruction manual towards the top of the page.   
 
 ***   
@@ -29,9 +29,10 @@
 
 ***
 
-   OR download the code from GitHub: https://github.com/marcdegraef/EMsoft   
-   NOTE: Click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to see a brief description of EMsoft's functionality.   
-* Copy all of the downloaded or compiled code into the "EMsoft" folder.   
+   OR download the binary files from GitHub: https://github.com/marcdegraef/EMsoft   
+   
+* Unpack the file downloaded from the MURI website (if you chose to not compile)   
+* Copy all of the downloaded or compiled code into the "EMsoft" folder    
 
 ***
 
