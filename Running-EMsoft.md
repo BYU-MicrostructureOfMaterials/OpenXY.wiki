@@ -4,7 +4,7 @@
       **EMmkxtal**   
       * Follow the prompts and input all of the crystal structure information   
       * Save the file as 'material.xtal' (i.e. Al.xtal.  Follow this pattern for every file).   
-         * You can see the list of usable material names here in the MainGUI of OpenXY.   
+         * You can see the list of usable material names in the MainGUI of OpenXY in the image below.   
 
 ***   
 
