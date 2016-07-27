@@ -31,8 +31,8 @@
 
    OR download the binary files from GitHub: https://github.com/marcdegraef/EMsoft   
    
-* Unpack the file downloaded from the MURI website (if you chose to not compile)   
-* Copy all of the downloaded or compiled code into the "EMsoft" folder    
+* Unpack the file downloaded from the MURI website (if you chose to not compile).      
+* Copy all of the downloaded or compiled code into the "EMsoft" folder and delete the "EMsoft-3.0-OSX" folder that was automatically created.    
 
 ***
 
