@@ -21,7 +21,7 @@
    NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  The XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.   
 ## Download or Compile the Code
    * Download the code: http://muri.materials.cmu.edu/?p=858  
-   NOTE: There is also a link to an instruction manual towards the top of the page.   
+   NOTE: There is also a link to an [instruction manual] (http://muri.materials.cmu.edu/wp-content/uploads/2015/11/EMsoft.pdf) towards the top of the page.   
 
 ***   
 
