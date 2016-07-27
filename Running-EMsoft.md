@@ -78,7 +78,9 @@
 ***
    
    * Also in MainGUI, click on the Settings drop down menu
-   * Click on Advanced Settings, and in the top drop down menu called 'Reference Image Type', select 'Simulated-Dyanmic'.  At the bottom of the menu, click 'Save & Close'.
+   * Click on Advanced Settings, and in the top drop down menu called 'Reference Image Type', select 'Simulated-Dyanmic'.  
+      * The program might prompt you to locate your EMsoft path if it your first time.  Click OK on the warning message, click on your EMsoft folder, and then click OPEN in the bottom right corner of the window.   
+   * At the bottom of the menu, click 'Save & Close'.  
 
 ***
 
