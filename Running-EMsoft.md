@@ -68,7 +68,7 @@
 
 ## Use EMsoft with OpenXY  
    * Create the Monte Carlo Simulation and Master Pattern BEFORE using OpenXY.   
-   * How to enable EMsoft (create and use dynamic simulations) while using OpenXY   
+   * Enable EMsoft (create and use dynamic simulations) in OpenXY   
     * Run MainGUI, click on the material drop down menu on the right side and select your material from the list.   
 
 ***
