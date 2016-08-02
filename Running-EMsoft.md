@@ -67,7 +67,7 @@
    * **Note:** Inside the EMsoft folder, there is a subfolder named 'manuals'.  Click on that to get to the documentation for all of the EMsoft programs.
 
 ## Use EMsoft with OpenXY  
-   * Create the Monte Carlo Simulation and Master Pattern before using OpenXY.   
+   * Create the Monte Carlo Simulation and Master Pattern BEFORE using OpenXY.   
    * How to enable EMsoft (create and use dynamic simulations) while using OpenXY   
     * Run MainGUI, click on the material drop down menu on the right side and select your material from the list.   
 
