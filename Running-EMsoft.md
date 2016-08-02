@@ -9,7 +9,7 @@
 ***   
 
 ![Select_Material](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Select_Material.png)   
-   * **NOTE:** See the 'Supplemental Programs' documentation to learn how to use the New Material GUI if your material name is not already in OpenXY.   
+   * **NOTE:** See the [Supplemental Programs] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Supplemental-Programs#new-material-gui) documentation to learn how to use the New Material GUI if your material name is not already in OpenXY.   
 
 ***
 
