@@ -48,10 +48,10 @@ Settings.grainID|Grain number for each scan point. Assigned by grain file or fin
 Settings.XStar|Pattern center x-value for each point in the scan
 Settings.YStar|Pattern center y-value for each point in the scan
 Settings.ZStar|Pattern center z-value for each point in the scan
-Settings.g|Adjusted rotation matrix for each scan point (this is only different from original rotation if using simulated pattern approach)
-Settings.F|Deformation gradient tensor between reference and scan point for real pattern approach, or absolute deformation for simulated pattern approach. (L-Scans only)
-Settings.Fa|Deformation gradient tensor between scan point and selected neighbor in x-direction (L-Scans only)
-Settings.Fc|Deformation gradient tensor between scan point and selected neighbor in y-direction (L-Scans only)
+Settings.g|Adjusted rotation matrix for each scan point (for real patterns it is the orientation of the reference pattern for that grain adjusted by the relative rotation from the reference)
+Settings.F|Deformation gradient tensor between reference and scan point for real pattern approach, or absolute deformation for simulated pattern approach (in crystal frame). (L-Scans only)
+Settings.Fa|Deformation gradient tensor between scan point and selected neighbor in x-direction (in crystal frame) (L-Scans only)
+Settings.Fc|Deformation gradient tensor between scan point and selected neighbor in y-direction (in crystal frame) (L-Scans only)
 Settings.U|Strain tensor for each point (obtained from polar decomposition of F) - either relative to reference point (real pattern method) or absolute (simulated pattern). (L-Scans only)
 Settings.Ua|Relative strain tensor between scan point and selected neighbor in x-direction (L-Scans only)
 Settings.Uc|Relative strain tensor between scan point and selected neighbor in y-direction (L-Scans only)
