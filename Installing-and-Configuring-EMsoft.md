@@ -48,7 +48,21 @@
 
 
 ## Environment Variables
-   *  json file:
+* Path Variable
+     * Open text editor with admin privileges using the following command:   
+     **sudo nano /etc/paths**   
+     NOTE: You will need to have Admin privileges and will be prompted to enter the password for your account.
+     * Add the following to the end of the file:   
+       **/Some/absolute/path/EMsoft/bin**   
+     * Click ^X (control-X) then 'Y' then return to save it.
+
+***
+
+![etc_path](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/etc_path.png)   
+
+***   
+
+*  json file:
      * Open Terminal
      * Navigate to the EMsoft/bin folder using the following command, inserting the path to the folders made above in _Create Folder Structure_ (see example in the figure below).   
    **cd /Users/[USER]/[PATH]/[TO]/[EMSOFT]/EMsoft/bin**   
@@ -74,18 +88,5 @@
       * Go to your home folder and locate the .config folder.  It will show up in washed-out text (signifying that it is a hidden folder).
       * To hide the hidden folder again, use the following command:   
          **defaults write com.apple.finder AppleShowAllFiles NO**   
-   * Path Variable
-     * Open text editor with admin privileges using the following command:   
-     **sudo nano /etc/paths**   
-     NOTE: You will need to have Admin privileges and will be prompted to enter the password for your account.
-     * Add the following to the end of the file:   
-       **/Some/absolute/path/EMsoft/bin**   
-     * Click ^X (control-X) then 'Y' then return to save it.
-
-***
-
-![etc_path](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/etc_path.png)   
-
-***
 
 * EMsoft is now ready for use.  See the [Running EMsoft] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-EMsoft#test-to-make-sure-emsoft-works-independent-of-openxy) page on this wiki to learn how to use the software.
