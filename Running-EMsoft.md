@@ -24,7 +24,7 @@
  
 ***
 
-   * Locate the template files in the 'EMdata' folder, right click it and select 'Get Info'.  Rename each file so it contains the material name and is saved as a '.nml' file.  For example, change 'EMMCOpenCL.template' to 'EMMCOpenCL_material.nml'.  Hit enter and select 'Use.nml' in the pop-up window.  Also in the 'Get Info' window, half way down click on 'Open With' and select XCode.   
+   * Locate the template files in the EMdata folder, right click it and select 'Get Info'.  Rename each file so it contains the material name and is saved as a '.nml' file.  For example, change 'EMMCOpenCL.template' to 'EMMCOpenCL_material.nml' (replace 'material' with the name of your material).  Hit enter and select 'Use.nml' in the pop-up window.  Also in the 'Get Info' window, half way down click on 'Open With' and select XCode.   
 
 ***
 
