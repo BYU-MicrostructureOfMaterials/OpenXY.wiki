@@ -49,9 +49,9 @@
 
 ## Environment Variables
 * Path Variable
-     * Open text editor **_with admin privileges_** using the following command:   
+     * Open the terminal with admin privileges and type the following command:   
      **sudo nano /etc/paths**   
-     NOTE: You will need to have Admin privileges and will be prompted to enter the password for your account.
+     NOTE: You will need to have **_Admin privileges_** and will be prompted to enter the password for your account.
      * Add the following to the end of the file:   
        **/Some/absolute/path/EMsoft/bin**   
      * Click ^X (control-X) then 'Y' then return to save it.
