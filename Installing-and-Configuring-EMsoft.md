@@ -49,7 +49,7 @@
 
 ## Environment Variables
 * Path Variable
-     * Open text editor with admin privileges using the following command:   
+     * Open text editor **_with admin privileges_** using the following command:   
      **sudo nano /etc/paths**   
      NOTE: You will need to have Admin privileges and will be prompted to enter the password for your account.
      * Add the following to the end of the file:   
