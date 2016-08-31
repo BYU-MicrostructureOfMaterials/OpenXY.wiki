@@ -3,7 +3,7 @@
       * Enter the following into the Terminal to launch the xtal file generator:   
       **EMmkxtal**   
       * Follow the prompts and input all of the crystal structure information   
-      * Save the file as 'material.xtal' (i.e. Al.xtal.  Follow this pattern for every file).   
+      * Save the file as 'material_name.xtal' (i.e. Al.xtal.  Follow this pattern for every file).   
          * You can see the list of usable material names in the MainGUI of OpenXY as shown in the image below.   
 
 ***   
