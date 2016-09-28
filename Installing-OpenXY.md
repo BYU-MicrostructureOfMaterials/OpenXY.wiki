@@ -6,6 +6,16 @@ This approach will require the user to set up a GibHub account and install Git (
 3. Sign into GitHub or set up user info in Git ([Git Initial Setup Guide](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup))
 4. Navigate to OpenXY on GitHub ([link to OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY))
 5. Select "Clone in Desktop" button if using GitHub GUI, or enter `git clone https://github.com/BYU-MicrostructureOfMaterials/OpenXY.git` into command line.
+6. OpenXY includes the quaternion repository as a submodule. To include the quaternion repository open a command terminal and run the following commands in the root directory:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git submodule init`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git submodule update`
+
+Or run the clone command in step 5 with the recursive option:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git clone -recursive https://github.com/BYU-MicrostructureOfMaterials/OpenXY.git`
+
 6. Open MainGUI.m in Matlab and change the Matlab working directory to point to the \Code folder (prompt will appear the code is run). For system requirements click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki#system-requirements).
 
 To request write-permission:
