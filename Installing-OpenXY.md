@@ -12,7 +12,7 @@ This approach will require the user to set up a GibHub account and install Git (
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git submodule update`
 
-Or run the clone command in step 5 with the recursive option:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Or run the clone command in step 5 with the recursive option:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git clone -recursive https://github.com/BYU-MicrostructureOfMaterials/OpenXY.git`
 
