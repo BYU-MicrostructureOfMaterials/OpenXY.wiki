@@ -1,12 +1,14 @@
 ##Running the included Steel Sample
 A detailed walk-through of running OpenXY on a real scan
-A \OpenXY... references refers to files within your local OpenXY directory, usually inside of C:\Users\[UserName]\Documents\GitHub\ for Windows users
+A \OpenXY... reference refers to files within your local OpenXY directory, usually inside of C:\Users\[UserName]\Documents\GitHub\ for Windows users.
+
+The sample set used in this example can be found [here](https://github.com/BYU-MicrostructureOfMaterials/DataSample_Steel). Download or clone the repository. A \Data Sample (Steel)\... reference refers to the location of this data set.
 
 1. Install OpenXY (for installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY))
 2. Open and run \OpenXY\Code\RunOpenXY.m in Matlab (Opens [MainGUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#maingui))
-3. **Select Scan File:** Click "Select Scan File" and select \OpenXY\Data Sample (Steel)\Steel-Ferrite-Martensite 40000X w 1x1 Pats.ang
-4. **Select First Image:** Click "Select First Image" and select \OpenXY\Data Sample (Steel)\Steel-Ferrite-Martensite 40000X w 1x1 Pats\Steel Ferrite-Martensite 40000X w 1x1 Pats_x0y0.jpg. Should open within scan file directory.
-5. **Select Output File:** Click "Select Output File" and select \OpenXY\Data Sample (Steel)\[Your choice]
+3. **Select Scan File:** Click "Select Scan File" and select \Data Sample (Steel)\Steel-Ferrite-Martensite 40000X w 1x1 Pats.ang
+4. **Select First Image:** Click "Select First Image" and select \Data Sample (Steel)\Steel-Ferrite-Martensite 40000X w 1x1 Pats\Steel Ferrite-Martensite 40000X w 1x1 Pats_x0y0.jpg. Should open within scan file directory.
+5. **Select Output File:** Click "Select Output File" and select \Data Sample (Steel)\[Your choice]
 6. **Enable PC Calibration:** Check "PC Calibration"
 7. **Enable Dislocation Density Calculation:** Go to Settings|[Advanced Settings](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings). Check "Calculate Dislocation Density". Click "Save & Close" to return to home GUI.
 8. **Change Sample Tilt Angle:** Go to Settings|[Microscope Settings](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#microscope-settings). Change Sample Tilt to 75 degrees. Most scans are taken at 70 deg, but this TSL scan was taken at 75 deg. Click "Save & Close" to return to home GUI.
