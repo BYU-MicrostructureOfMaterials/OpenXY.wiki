@@ -25,4 +25,5 @@ To request write-permission:
 ###Installing without GitHub
 1. Navigate to OpenXY on GitHub ([link to OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY))
 2. Select "Download ZIP" button. Extract folder contents onto computer.
-3. Open MainGUI.m in Matlab and change the Matlab working directory to point to the \Code folder (prompt will appear when the code is run) For system requirements click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki#system-requirements).
+3. Download the quaternion package (found [here](https://github.com/BYU-MicrostructureOfMaterials/quaternions)) and extract into the OpenXY/Code/quaternions folder.
+4. Open MainGUI.m in Matlab and change the Matlab working directory to point to the \Code folder (prompt will appear when the code is run) For system requirements click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki#system-requirements).
