@@ -1,4 +1,4 @@
-###Settings Structure
+### Settings Structure
 |Variable|Comment|
 |--------|:------|
 Settings.AccelVoltage|
@@ -79,7 +79,7 @@ Settings.data.phi2rn|Same as Settings.data.g but individual Euler angles
 Settings.data.xpos|Same as Settings.XData
 Settings.data.ypos|Same as Settings.YData
 
-###Alpha_data Structure
+### Alpha_data Structure
 |Variable|Comment|
 |--------|:------|
 alpha_data.r|Number of points in the x direction
