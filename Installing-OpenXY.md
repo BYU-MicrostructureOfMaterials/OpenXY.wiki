@@ -1,4 +1,4 @@
-###Installing OpenXY using GitHub Cloning (Recommended)
+### Installing OpenXY using GitHub Cloning (Recommended)
 This approach will require the user to set up a GibHub account and install Git (or GitHub) on their computer. This approach is recommended so that the user will get automatically notified when new changes have been made, and makes receiving these changes extremely easy. For anyone interested in becoming a co-developer on the project, this approach is required.
 
 1. Set up a GitHub Account ([GitHub Login](https://github.com/))
@@ -22,7 +22,7 @@ To request write-permission:
 2. Send an email request to byuopenxy@gmail.com (include your GitHub ID)
 
 
-###Installing without GitHub
+### Installing without GitHub
 1. Navigate to OpenXY on GitHub ([link to OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY))
 2. Select "Download ZIP" button. Extract folder contents onto computer.
 3. Download the quaternion package (found [here](https://github.com/BYU-MicrostructureOfMaterials/quaternions)) and extract into the /OpenXY/Code/quaternions folder.
