@@ -1,4 +1,4 @@
-##Running the included Steel Sample
+## Running the included Steel Sample
 A detailed walk-through of running OpenXY on a real scan
 A \OpenXY... reference refers to files within your local OpenXY directory, usually inside of C:\Users\[UserName]\Documents\GitHub\ for Windows users.
 
