@@ -1,6 +1,6 @@
 For installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY).
 
-###Contents
+### Contents
 * Instructions:
    - [Overview of Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#overview-of-running-openxy)
    - [Detailed Instructions on Running OpenXY](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#detailed-instructions-on-running-openxy)
@@ -12,7 +12,7 @@ For installation instructions click [here](https://github.com/BYU-Microstructure
    - [PC Calibration GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#pc-calibration)
    - [Output Plotting GUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
 
-###Overview of Running OpenXY
+### Overview of Running OpenXY
 These are the basic steps of the analysis procedure:
 
 1. Select Scan and set parameters using initial GUI's
@@ -21,7 +21,7 @@ These are the basic steps of the analysis procedure:
 4. Perform Dislocation Density Calculation (Optional)
 5. Plot Results
 
-###Detailed Instructions on Running OpenXY
+### Detailed Instructions on Running OpenXY
 These instructions assume a basic understanding of Matlab functionality.
 
 1. Open and Run RunOpenXY.m (calls MainGUI.m) in Matlab (accept any prompt to change folder)
@@ -74,7 +74,7 @@ These instructions assume a basic understanding of Matlab functionality.
    * Generate plots from list of available parameters
    * For more info on Output Plotting click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#output-plotting)
 
-###MainGUI
+### MainGUI
 ![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/MainGUI.PNG)
 
 1. **Select Scan File:** Opens a window to select a .ang or .ctf fie. Automatically checks for the corresponding grain or .cpr file. Will display a warning message if none is found.
@@ -109,7 +109,7 @@ These instructions assume a basic understanding of Matlab functionality.
 25. **Advanced Settings:** Launches Advanced Settings GUI to edit calculation options such as reference pattern type (real or simulated) and enable dislocation density calculation. For more information click here.
 26. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click here.
 
-###Advanced Settings
+### Advanced Settings
 ![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Advanced.PNG)
 
 1. **Reference Image Type:** Specifies the type and location of the reference images used in the cross-correlation analysis
@@ -139,7 +139,7 @@ These instructions assume a basic understanding of Matlab functionality.
 12. **Save & Close:** Saves all changes and returns to MainGUI
 13. **Cancel:** Discards all changes and returns to MainGUI
 
-###ROI Settings
+### ROI Settings
 The ROI Settings menu can only be opened once a scan file and first image have been selected in MainGUI
 ![ROI Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/ROISettings.PNG)
 
@@ -162,7 +162,7 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 12. **Refresh Filtered Image:** Re-applies filter settings (8) and (9) to (2)
 13. **Update ROIs:** Displays ROIs on (2) and (3).
 
-##Microscope Settings
+### Microscope Settings
 ![Microscope Settings](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/MicroscopeSettings.PNG)
 
 1. **Accel Voltage:** The strength of the electron beam set by the user in the SEM, in KeV.​
@@ -172,7 +172,7 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 5. **Camera Azimuthal (deg):** The anticlockwise angle between the positive x-axis of the phosphorus screen and the projection of the normal vector of the camera onto the xy plane of the phosphorus screen.
 
 
-###PC Calibration
+### PC Calibration
 Uses strain minimization on a number of selected points to correct the pattern center for each point in the scan. Allows for a couple plane fitting options.
 ![Pattern Center Calibration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/PCGUI.PNG)
 
@@ -194,7 +194,7 @@ Uses strain minimization on a number of selected points to correct the pattern c
 12. **Save PCCal Results to Settings:** Saves entire calibration to results structure to be loaded by a subsequent analysis (10). Saves to Settings.PCCal structure. 
 
 
-###Output Plotting
+### Output Plotting
 Generates several plots for displaying results from OpenXY
 ![Output Plotting](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/OutputPlotting.PNG)
 
