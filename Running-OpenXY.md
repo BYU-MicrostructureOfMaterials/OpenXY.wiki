@@ -1,4 +1,4 @@
-For installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY).
+﻿For installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY).
 
 ### Contents
 * Instructions:
@@ -77,37 +77,41 @@ These instructions assume a basic understanding of Matlab functionality.
 ### MainGUI
 ![MainGUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/MainGUI.PNG)
 
-1. **Select Scan File:** Opens a window to select a .ang or .ctf fie. Automatically checks for the corresponding grain or .cpr file. Will display a warning message if none is found.
-2. Once a file is selected using (1), the name of the scan file is displayed
-3. Once a file is selected using (1), the folder of the scan file is displayed
-4. Once a file is selected using (1), the size (rows x columns) of the scan is displayed
-5. **Select First Image:** Opens a window to select the first image in the scan. All image types supported by the Matlab imread function are supported (includes .jpg, .tiff, .bmp, .gif, and .png). OpenXY will automatically attempt to verify if the image is the first image in the scan, and will query the user if a discrepancy is found.
-6. Once an image is selected using (5), the name of the image is displayed
-7. Once an image is selected using (5), the folder of images is displayed
-8. Once an image is selected using (5), the size of the image is displayed [pixel height x pixel width (size in KB)]
-9. **Select Output File:** Opens a window to select the location and base name of the output files. Automatically checks if any files will be overwritten
-10. Once a file is selected using (9), the name of the results file (.mat) is displayed. "AnalysisParams_" is appended to the name specified in (9)
-11. Once a file is selected using (9), the name of the corrected scan file (.ang or .ctf) is displayed. "Corr_" is appended to the name specified in (9)
-12. Once a file is selected using (9), the output folder is displayed
-13. **Scan Type:** Specifies the layout of the points of the scan. Select "Square" for a linearly aligned grid. Select "Hexagonal" for an offset grid pattern. Select "Square" for line scans.
-14. **Material:** Select the material of scan. Select "Auto-detect" prior to selecting the scan file in (1) to allow OpenXY to attempt to identify the material from the grain or .cpr file. For more information on adding or editing materials click here
-15. **Processors:** Specifies the number of cores assigned the Matlab Parallel Processing pool. Defaults to one less than the total number of cores (not including logical cores) available. Select 1 core to disable parallel processing (for now, the parallel processing toolbox is still required).
-16. **PC Calibration:** Check to enable PC Calibration. Will open PCCalGUI at the beginning of the analysis. Uses strain minimization to correct the pattern center for each point of the scan, improving the accuracy of the strain calculation.
-17. **Display Shifts:** Displays graphical representation of regions of interest (ROI) shifts during cross correlation. Not available with parallel processing, select 1 processor (15) to enable.
+1. **Select Subscan:** Opens a menu alowing you to selct a smaller sub-scan to run cross-correlation analysis on.
+2. **Select Scan File:** Opens a window to select a .ang or .ctf fie. Automatically checks for the corresponding grain or .cpr file. Will display a warning message if none is found.
+3. Once a file is selected using (2), the name of the scan file is displayed
+4. Once a file is selected using (2), the folder of the scan file is displayed
+5. Once a file is selected using (2), the size (rows x columns) of the scan is displayed
+6. **Select First Image:** Opens a window to select the first image in the scan. All image types supported by the Matlab imread function are supported (includes .jpg, .tiff, .bmp, .gif, and .png). OpenXY will automatically attempt to verify if the image is the first image in the scan, and will query the user if a discrepancy is found.
+6. Once an image is selected using (6), the name of the image is displayed
+7. Once an image is selected using (6), the folder of images is displayed
+8. Once an image is selected using (6), the size of the image is displayed [pixel height x pixel width (size in KB)]
+10. **Select Output File:** Opens a window to select the location and base name of the output files. Automatically checks if any files will be overwritten
+11. Once a file is selected using (10), the name of the results file (.mat) is displayed. "AnalysisParams_" is appended to the name specified in (9)
+12. Once a file is selected using (10), the name of the corrected scan file (.ang or .ctf) is displayed. "Corr_" is appended to the name specified in (9)
+13. Once a file is selected using (10), the output folder is displayed
+14. **Scan Type:** Specifies the layout of the points of the scan. Select "Square" for a linearly aligned grid. Select "Hexagonal" for an offset grid pattern. Select "Square" for line scans.
+15. **Material:** Select the material of scan. Select "Auto-detect" prior to selecting the scan file in (2) to allow OpenXY to attempt to identify the material from the grain or .cpr file. For more information on adding or editing materials click here
+16. **Processors:** Specifies the number of cores assigned the Matlab Parallel Processing pool. Defaults to one less than the total number of cores (not including logical cores) available. Select 1 core to disable parallel processing (for now, the parallel processing toolbox is still required).
+17. **Display Shifts:** Displays graphical representation of regions of interest (ROI) shifts during cross correlation. Not available with parallel processing, select 1 processor (16) to enable.
 18. **Run Button:** Starts cross-correlation analysis. The analysis steps are outlined below:
    1. Extract information from scan file, correlate each point with an image file, and set up key variables.
-   2. Launch PC Calibration GUI (optional)
-   3. Perform cross-correlation using real or simulated reference images
-   4. Calculated dislocation density (optional)
-   5. Launch Output Plotting GUI
-19. **Load Previous Analysis:** Loads previous settings from previous session. May not load any settings if no settings were selected the last time MainGUI was launched.
-20. **Load Analysis:** Loads settings saved in a .mat file. File must contain a Settings structure. The output (AnalysisParams_...mat) file of a previous analysis may be selected to load the settings used in that analysis.
-21. **Save Analysis:** Saves current settings to a .mat file that may be reloaded later
-22. **Restore Default Settings:** Restores all settings to their initial settings when MainGUI is launched. This includes the scan, image, and output file selections.
-23. **Close:** Exits MainGUI and saves current settings to a temporary file (may be reloaded by (19))
-24. **ROI Settings:** Launches ROI Settings GUI to edit image filter and ROI selection settings. For more information click here.
-25. **Advanced Settings:** Launches Advanced Settings GUI to edit calculation options such as reference pattern type (real or simulated) and enable dislocation density calculation. For more information click here.
-26. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click here.
+   2. Perform cross-correlation using real or simulated reference images
+   3. Calculated dislocation density (optional)
+   4. Launch Output Plotting GUI
+19. **Test:** Perform cross-correlation on a single image of the scan.
+20. **Load Previous Analysis:** Loads previous settings from previous session. May not load any settings if no settings were selected the last time MainGUI was launched.
+21. **Load Analysis:** Loads settings saved in a .mat file. File must contain a Settings structure. The output (AnalysisParams_...mat) file of a previous analysis may be selected to load the settings used in that analysis.
+22. **Save Analysis:** Saves current settings to a .mat file that may be reloaded later
+23. **Restore Default Settings:** Restores all settings to their initial settings when MainGUI is launched. This includes the scan, image, and output file selections.
+24. **Esport Settings:** Exports the current settings to the MatLab workspace.
+25. **Close:** Exits MainGUI and saves current settings to a temporary file (may be reloaded by (19))
+26. **ROI Settings:** Launches ROI Settings GUI to edit image filter and ROI selection settings. For more information click here.
+27. **Advanced Settings:** Launches Advanced Settings GUI to edit calculation options such as reference pattern type (real or simulated) and enable dislocation density calculation. For more information click here.
+28. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click here.
+29. **PC Calibration:** Launches PC Calibration GUI. Uses strain minimization to correct the pattern center for each point of the scan, improving the accuracy of the strain calculation.
+30. **Test Geometry:** Launches the Test Geometry GUI to test the accuracy of the geometry calibrations for the scan.
+31. **Open All Menus:** Opens all menu GUIs.
 
 ### Advanced Settings
 ![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Advanced.PNG)
