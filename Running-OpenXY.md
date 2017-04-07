@@ -106,11 +106,11 @@ These instructions assume a basic understanding of Matlab functionality.
 23. **Restore Default Settings:** Restores all settings to their initial settings when MainGUI is launched. This includes the scan, image, and output file selections.
 24. **Esport Settings:** Exports the current settings to the MatLab workspace.
 25. **Close:** Exits MainGUI and saves current settings to a temporary file (may be reloaded by (19))
-26. **ROI Settings:** Launches ROI Settings GUI to edit image filter and ROI selection settings. For more information click here.
-27. **Advanced Settings:** Launches Advanced Settings GUI to edit calculation options such as reference pattern type (real or simulated) and enable dislocation density calculation. For more information click here.
-28. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click here.
-29. **PC Calibration:** Launches PC Calibration GUI. Uses strain minimization to correct the pattern center for each point of the scan, improving the accuracy of the strain calculation.
-30. **Test Geometry:** Launches the Test Geometry GUI to test the accuracy of the geometry calibrations for the scan.
+26. **ROI Settings:** Launches ROI Settings GUI to edit image filter and ROI selection settings. For more information click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#roi-settings).
+27. **Advanced Settings:** Launches Advanced Settings GUI to edit calculation options such as reference pattern type (real or simulated) and enable dislocation density calculation. For more information click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings).
+28. **Microscope Settings:** Launches Microscope Settings GUI to edit microscope settings such as acceleration voltage and sample title. For more information click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#microscope-settings).
+29. **PC Calibration:** Launches PC Calibration GUI. Uses strain minimization to correct the pattern center for each point of the scan, improving the accuracy of the strain calculation. More information coming soon.
+30. **Test Geometry:** Launches the Test Geometry GUI to test the accuracy of the geometry calibrations for the scan. More information coming soon.
 31. **Open All Menus:** Opens all menu GUIs.
 
 ### Advanced Settings
@@ -178,25 +178,26 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 
 ### PC Calibration
 Uses strain minimization on a number of selected points to correct the pattern center for each point in the scan. Allows for a couple plane fitting options.
-![Pattern Center Calibration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/NewGUI/Documentation/PCGUI.PNG)
+![Pattern Center Calibration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/PCGUI.PNG)
 
-1. **Image Toolbar:** Controls for manipulating the plots. Tools for rotation, panning, zoom in and zoom out, respectively.
-2. **IQ Map:** Plot of image quality for entire scan. Shows calibration points once selected.
-3. **Pattern Center:** Plot of pattern center (blue circle) and new pattern center (green) once calibrated. Fit planes are also used plotted when selected.
-4. **Select Points:** Opens a duplicate plot of (2) to select the calibration points. For 2D scans a minimum of 3 points must be selected. Only 1 point is required for line scans. Select points using either mouse button. Use RETURN or right-click the last point to save the calibration points. Re-selecting the points will erase all previously selected points. For best results select points with high image quality evenly distributed over the entire scan.
-5. **Calibrate:** Runs strain-minimization calibration on each of the calibration points. Runs in parallel when enabled.
-6. **Read PC from TIFF:** Enabled only if a custom .tiff tag with PC info is detected in the first image (inside of MainGUI.m). Reads PC data for each point from the image. May be used instead of strain-minimization calibration.
-7. **Save, Close and Run After Calibration:** Check before calibrating (5) to automatically continue on to cross-correlation analysis after calibration is complete.
-8. **Screen Size:** Size of the phosphor screen in microns. Used only to calculate the Naive Plane Fit.
-9. **Plane Fit Type:** 3 options
-   * Naive Plane Fit: The calibrated points are averaged to approximate the location of the scan. The relative position of each scan point is determined using the sample tilt and the X and Y coordinates of the scan at the face value.
-   * PC Data Fit: The calibrated points are used to fit a plane mapping the X and Y coordinates from the EBSD collection software to the pattern center at each point in a least squares sense. This method is not advisable except for very large scans due to the large amount of scatter in our PC calibration method.
-   * From TIFF: Uses the values read from TIFF images. Only enabled after (6) is run.
-   * None: The calibrated points are averaged to approximate the location of the scan. Each scan point is assumed to lie precisely at this location. This method is useful for very small scans or for scans that relied on the rastering of the stage and not the beam.
-10. **Save and Close:** Select once calibration is completed to continue analysis. If no calibration exists, it will prompt to continue without calibration, return to the PC Calibration menu, or cancel and return to MainGUI. 
-11. **Load PCCalc:** Opens a window to select an AnalysisParams_...mat results file with PC Calibration Data for the same scan. Allows the user to skip the time-intensive calibration procedure if repeating an analysis. Note that the GUI checks for compatibility between the selected scan file and the scan currently being analyzed. If successfully loaded, the user will be able to modify the Plane Fit Type and see the plots as normal.
-12. **Save PCCal Results to Settings:** Saves entire calibration to results structure to be loaded by a subsequent analysis (10). Saves to Settings.PCCal structure. 
-
+1. **Pattern Center List:** Lists of pattern center calibrations.
+2. **Edit PC:** Opens the PCEdit GUI to edit the currently selected Patern center calibration.
+3. **Remove PC:** Delete currently selected pater center calibration.
+4. **Pattern Center Type:** Choose the type of calculation to compute the new pattern center.
+Options:
+-Strain Minimization:
+-Grid: 
+Manual: Manualy enter the position of the pattern center.
+5. **Add New PC:** Opens the PCEdit GUI to adjust settings to create a new pattern center calibration, then runs the calculations. **Note:** this process can take several hours.
+6. **Auto-Run OpenXY:** If this box is checked when Add new PC is selected, OpenXY will automaticaly run after patern center calculations are complete.
+7. X Star: The x coordinate of the pattern center.
+8. Y Star: The y coordinate of the pattern center.
+9. Z Star: The z coordinate of the pattern center.
+10. **Close:** Closes the PCGUI and returns to the MainGUI.
+11. **PC Plot:** Plots the Default pattern center, the new pattern center and the pattern center adjustment plane.
+12. **IPF Plot:** Plots the inverse pole figures for the entire scan.
+13. **IQ Plot:** Plots the image quality for the entire scan.
+14. **Plot GB's** If this box is checked, will also plot the grain boundaries. **Note:** Not available with PC Plot.
 
 ### Output Plotting
 Generates several plots for displaying results from OpenXY
