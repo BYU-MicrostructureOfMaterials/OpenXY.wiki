@@ -183,11 +183,10 @@ Uses strain minimization on a number of selected points to correct the pattern c
 1. **Pattern Center List:** Lists of pattern center calibrations.
 2. **Edit PC:** Opens the PCEdit GUI to edit the currently selected Patern center calibration.
 3. **Remove PC:** Delete currently selected pater center calibration.
-4. **Pattern Center Type:** Choose the type of calculation to compute the new pattern center.
-Options:
--Strain Minimization:
--Grid: 
-Manual: Manualy enter the position of the pattern center.
+4. **Pattern Center Type:** Choose the type of calculation to compute the new pattern center. You can choose from the following options:
+  * Strain Minimization:
+  * Grid: 
+  * Manual: Manualy enter the position of the pattern center.
 5. **Add New PC:** Opens the PCEdit GUI to adjust settings to create a new pattern center calibration, then runs the calculations. **Note:** this process can take several hours.
 6. **Auto-Run OpenXY:** If this box is checked when Add new PC is selected, OpenXY will automaticaly run after patern center calculations are complete.
 7. X Star: The x coordinate of the pattern center.
@@ -198,6 +197,24 @@ Manual: Manualy enter the position of the pattern center.
 12. **IPF Plot:** Plots the inverse pole figures for the entire scan.
 13. **IQ Plot:** Plots the image quality for the entire scan.
 14. **Plot GB's** If this box is checked, will also plot the grain boundaries. **Note:** Not available with PC Plot.
+15. **X Star:** Enter the coordinate for X star. Will automaticaly convert between OIM & HKL.
+16. **Y Star:** Enter the coordinate for Y star. Will automaticaly convert between OIM & HKL.
+17. **Z Star:** Enter the coordinate for Z star. Will automaticaly convert between OIM & HKL.
+18. **PC type:** Select the type of pattern center calibration.
+19. **Plane Fit:** Select the type of plane fit.
+20. **Name:** Name this patrern center calibration.
+21. **Done:** Close the PCEdit GUI and either save the changes or begin pattern center calculations.
+22. **Cancel:** Close the PCEdit GUI without either savin the changes or begining pattern center calculations.
+23. **Number of Patterns:** Enter the number of patterns used in pattern center calibration. 
+24. **Number of Points per Pattern:** Enter the number of points per pattern.
+25. **Step Size:** The size of steps taken
+26. **Point Selection:**
+  * Automatic: Automaticaly aranges the points in a square grid.
+  * Manual: Allows the user to manualy select points used in the pattern center calibration.
+21. **Select Points:** Displays a plot that allows the user to select the points used in pattern center calibration.
+28. **Plot Type:**
+  * Inverse Pole Figure: Displays the inverse pole figure plot of the scan.
+  * Image Quality Figure: Displays the image quality plot of the scan.
 
 ### Output Plotting
 Generates several plots for displaying results from OpenXY
