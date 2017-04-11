@@ -114,34 +114,52 @@ These instructions assume a basic understanding of Matlab functionality.
 31. **Open All Menus:** Opens all menu GUIs.
 
 ### Advanced Settings
-![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Advanced.PNG)
+![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/Advanced.PNG)
 
-1. **Reference Image Type:** Specifies the type and location of the reference images used in the cross-correlation analysis
-   * Simulated: Kinematically simulated patterns. Allows for absolute strain measurement.
-   * Real-Grain Ref: Selects a single reference pattern from a central position in each grain
-   * Real-Single Ref: User selects a reference image in (2) using the image's index ((2) will change from "Iteration Limit" to "Ref Image Index" when a Real reference pattern method is selected.)
-2. **Iteration Limit** OR **Ref Image Index:** 
+1. **Calculate Strain:** Toggles whether or not strain is calculated when cross corelation is run.
+2. **Reference Image Type:** Specifies the type and location of the reference images used in the cross-correlation analysis
+   * Simulated-Kinematic: Kinematically simulated patterns. Allows for absolute strain measurement.
+   * Simulated-Dynamic: Dynamicaly simulated Patterns. Allows for absolute strain measurement. **Note:** Requires EMsoft. For information on installing EMsoft, click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-and-Configuring-EMsoft).
+   * Real-Grain Ref: Selects a single reference pattern from a central position in each grain. Enables (10)
+   * Real-Single Ref: User selects a reference image in (3) using the image's index ((3) will change from "Iteration Limit" to "Ref Image Index" when a Real reference pattern method is selected.)
+3. **Iteration Limit** OR **Ref Image Index:** 
    * Iteration Limit: Specifies the number times the analysis will loop through the cross-correlation algorithm. For more information on the calculation click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality)
    * Ref Image Index: For "Real-Single Ref" selection in (1), selects the image to be used as the reference pattern for the entire scan.
-3. **Standard Deviation:** Specifies the number of standard deviations of error to determine outlier ROI shifts to be removed. Typical values are between 2-4.
-4. **Misorientation Tol (Degrees):** 
-5. **Real Reference Selection:** 
+4. **Standard Deviation:** Specifies the number of standard deviations of error to determine outlier ROI shifts to be removed. Typical values are between 2-4.
+5. **Misorientation Tol (Degrees):** 
+6. **Real Reference Selection:** 
    * IQ > Fit > Cl: 
-   * Min Kernel Avg Miso: Enables (11)
-6. **Calculated Dislocation Density:** Check to enable dislocation density calculation. Will add an alpha_data structure to output file containing dislocation density data. Enables (7)-(9).
-7. **Split  Dislocation Density:** Enables (10)
-8. **Number of Points to Skip:** 3 options
+   * Min Kernel Avg Miso: Enables (17)
+7. **Grain ID Method:** 
+   * Grain File: Use the grain information in the grain file.
+   * Find Grains: OpenXY manually locates grains. Enables (8)
+8. **Minimum Grain Size:** Determines the minimum size of each grain when the Find Grains option is used.
+9. **Display Grain Map:** Displays a plot representing the individual grains in the scan.
+10. **Edit Ref Points:** Edit the points used as refrence images when Real-Grain Ref option is used.
+11. **Calculated Dislocation Density:** Check to enable dislocation density calculation. Will add an alpha_data structure to output file containing dislocation density data. Enables (12)-(13).
+12. GND Method:** Selects which method is used to calculate dislocation density:
+   * Full Cross-Correlation:
+   * Partial Cross-Correlation: Strain must also be calculated with this option.
+   * Orientation-Based:
+13. **Number of Points to Skip:** 3 options
    * 'a': Runs all step sizes
    * 't': Run step sizes of 2
    * Positive integer: Number of points to skip
 
 ![Skip Points Help](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Code/SkipPoints.jpg)
 
-9. **IQ Cutoff:**
-10. **Split DD Method:**
-11. *Select Kernal Avg Miso File:**
-12. **Save & Close:** Saves all changes and returns to MainGUI
-13. **Cancel:** Discards all changes and returns to MainGUI
+14. **IQ Cutoff:**
+15. **Split Dislocation Density:** Enables (16)
+16. **Nye terms to include:**
+   * Nye-Kroner:
+   * Nye-Kroner (pantleon):
+   * Distortion-Matchin:
+17. **Select Kernal Avg Miso File:**
+18. Displays the name of the selected file.
+19. Displays the folder where the selected file is saved.
+20. **Enable Profiler:** Runs a Profiler during cross corelation and displays the results after analysis is completed.
+21. **Save & Close:** Saves all changes.
+22. **Cancel:** Discards all unsaved changes and returns to MainGUI.
 
 ### ROI Settings
 The ROI Settings menu can only be opened once a scan file and first image have been selected in MainGUI
