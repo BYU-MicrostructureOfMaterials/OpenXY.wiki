@@ -186,7 +186,7 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 
 
 ### Microscope Settings
-![Microscope Settings](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/MicroscopeSettings.PNG)
+![Microscope Settings](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/MicroscopeSettings.PNG)
 
 1. **Accel Voltage:** The strength of the electron beam set by the user in the SEM, in KeV.​
 2. **Sample Tilt:** The inclination of sample surface with respect to the perpendicular to the electron beam. 70 deg is considered ideal for EBSP collection. The angle is converted to radians when stored in the code.
