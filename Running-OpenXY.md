@@ -193,11 +193,13 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 3. **Sample Azimuthal:** The anticlockwise angle between the positive x-axis of the phosphorus screen and the projection of the normal vector of the sample onto the xy plane of the phosphorus screen.
 4. **Camera Elevation (deg):** The inclination of the camera normal to the horizontal. 
 5. **Camera Azimuthal (deg):** The anticlockwise angle between the positive x-axis of the phosphorus screen and the projection of the normal vector of the camera onto the xy plane of the phosphorus screen.
-
+6. **Screen Size:** The scale of the scans in microns/pixle.
+7. **Close:** Discards any unsaved changes and closes the GUI.
+8. **Save:** Saves the current settings.
 
 ### PC Calibration
 Uses strain minimization on a number of selected points to correct the pattern center for each point in the scan. Allows for a couple plane fitting options.
-![Pattern Center Calibration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/PCGUI.PNG)
+![Pattern Center Calibration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/PCGUI.PNG)
 
 1. **Pattern Center List:** Lists of pattern center calibrations.
 2. **Edit PC:** Opens the PCEdit GUI to edit the currently selected Patern center calibration.
