@@ -1,5 +1,5 @@
 ## What is EMsoft?
-   * Click [here] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to read a brief description of its functionality with OpenXY.
+   * Click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to read a brief description of its functionality with OpenXY.
 
 ## Create Folder Structure   
    * Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."   
@@ -21,7 +21,7 @@
    NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.   
 ## Download or Compile the Code
    * Download the code: http://muri.materials.cmu.edu/?p=858  
-   NOTE: There is also a link to an [instruction manual] (http://muri.materials.cmu.edu/wp-content/uploads/2015/11/EMsoft.pdf) towards the top of the page.   
+   NOTE: There is also a link to an [instruction manual](http://muri.materials.cmu.edu/wp-content/uploads/2015/11/EMsoft.pdf) towards the top of the page.   
 
 ***   
 
@@ -89,4 +89,4 @@
       * To hide the hidden folder again, use the following command:   
          **defaults write com.apple.finder AppleShowAllFiles NO**   
 
-* EMsoft is now ready for use.  See the [Running EMsoft] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-EMsoft#test-to-make-sure-emsoft-works-independent-of-openxy) page on this wiki to learn how to use the software.
+* EMsoft is now ready for use.  See the [Running EMsoft](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-EMsoft#test-to-make-sure-emsoft-works-independent-of-openxy) page on this wiki to learn how to use the software.
