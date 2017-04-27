@@ -93,7 +93,7 @@ These instructions assume a basic understanding of Matlab functionality.
 14. **Scan Type:** Specifies the layout of the points of the scan. Select "Square" for a linearly aligned grid. Select "Hexagonal" for an offset grid pattern. Select "Square" for line scans.
 15. **Material:** Select the material of scan. Select "Auto-detect" prior to selecting the scan file in (2) to allow OpenXY to attempt to identify the material from the grain or .cpr file. For more information on adding or editing materials click here
 16. **Processors:** Specifies the number of cores assigned the Matlab Parallel Processing pool. Defaults to one less than the total number of cores (not including logical cores) available. Select 1 core to disable parallel processing (for now, the parallel processing toolbox is still required).
-17. **Display Shifts:** Displays graphical representation of regions of interest (ROI) shifts during cross correlation. Not available with parallel processing, select 1 processor (16) to enable.
+17. **Display Shifts:** Displays graphical representation of regions of interest (ROI) shifts during cross correlation. Not available with parallel processing, select 1 processor (16) to enable. For more information, click [here]( https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#display-shifts).
 18. **Run Button:** Starts cross-correlation analysis. The analysis steps are outlined below:
    1. Extract information from scan file, correlate each point with an image file, and set up key variables.
    2. Perform cross-correlation using real or simulated reference images
@@ -112,6 +112,11 @@ These instructions assume a basic understanding of Matlab functionality.
 29. **PC Calibration:** Launches PC Calibration GUI. Uses strain minimization to correct the pattern center for each point of the scan, improving the accuracy of the strain calculation. More information coming soon.
 30. **Test Geometry:** Launches the Test Geometry GUI to test the accuracy of the geometry calibrations for the scan. More information coming soon.
 31. **Open All Menus:** Opens all menu GUIs.
+
+###Display Shifts
+![Display Shifts](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/Shifts.PNG)
+
+This option will display each image of the scan alongside the corresponding reference image. On top of these images will be the calculated shifts of each of the ROIs. The green lines represent the shifts that are used to calculate the deformation gradient tensor, while the red ones are outliers that are ignored in the calculation. Outliers are determined according to the Standard Deviation option (4) in [Advanced Settings](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings). The blue lines are the shifts predicted by the final deformation gradient tensor.
 
 ### Advanced Settings
 ![Advanced Settings GUI](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/Advanced.PNG)
