@@ -15,11 +15,10 @@
 ### Overview of Running OpenXY
 These are the basic steps of the analysis procedure:
 
-1. Select Scan and set parameters using initial GUI's
-2. Perform Pattern Calibration (Optional)
-3. Perform Cross-Correlation Analysis
-4. Perform Dislocation Density Calculation (Optional)
-5. Plot Results
+1. Select Scan and first image
+2. Edit options with the settings menus (Optional)
+3. Perform Cross-Correlation Analysis/ Dislocation Density Calculation 
+4. Plot Results
 
 ### Detailed Instructions on Running OpenXY
 These instructions assume a basic understanding of Matlab functionality.
@@ -34,38 +33,35 @@ These instructions assume a basic understanding of Matlab functionality.
    * The name of actual outputs will have prefixes added to this name (see info window below button). 
    * OpenXY will automatically check if any files will be overwritten.
 5. Change microscope settings
-   * Open microscope settings from Settings|Microscope Settings menu (or press Cntl+M).
+   * Open microscope settings from Settings|Microscope Settings menu (or press Ctrl+M).
    * Change microscope settings to match the the scan.
    * For more information on microscope settings click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#microscope-settings)
 6. Change Calculation Preferences
-   * Open advanced settings from Settings|Advanced Settings (or press Cntl+A).
-   * To change Reference Pattern type use the "Reference Image Type" dropdown:
-     - Simulated: Uses kinematically simulated reference patterns to obtain absolute stress and stress data
-     - Real-Grain Ref: Uses a real pattern automatically selected from a central portion of each grain
-     - Real-Single Ref: Uses a real pattern manually selected by user by image index (In "Ref Image Index" box).
+   * Open advanced settings from Settings|Advanced Settings (or press Ctrl+A).
    * For more info on the advanced settings menu click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings)
 7. Change ROI/Image Preferences
-   * Open ROI settings menu from Settings|ROI Settings (or press Cntl+R)
+   * Open ROI settings menu from Settings|ROI Settings (or press Ctrl+R)
    * For more info on the ROI Settings menu click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#roi-settings)
-8. Select Scan Type
+8. Edit the Pattern Center calibrations
+   * Open ROI settings menu from Settings|PC Calibration (or press Ctrl+X)
+   * For more info on PC Calibration click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#pc-calibration)
+9. Select Scan Type
    * Use "Scan Type" dropdown menu on MainGUI
    * Both Square and Hexagonal scans supported
    * Select Square scan type for line scans
-9. Select Material
+10. Select Material
    * Use "Material" dropdown menu on MainGUI
    * Manually select from the list of materials OR
-   * Set to auto-detect prior to selecting the scan file (Step 2). If the auto-detect can't recognize the material specified in the grain or .cpr file, it will display a warning message
+   * Set to “Scan File” to use the material specified in the scan file
    * For info on adding/editing a material, click here
-10. Select Number of Processors
+11. Select Number of Processors
    * Use "Processors" dropdown menu on MainGUI
    * Defaults to one less than the total number of processor cores available
-   * OpenXY detects the number of processor cores available for parallel processings (logical cores not included)
+   * OpenXY detects the number of processor cores available for parallel processing (logical cores not included)
    * Select 1 core to disable parallel processing, and select more cores for faster calculation time
-11. Enable/Disable Pattern Center Calibration
-   * Check the "PC Calibration" checkbox on MainGUI to enable PC Calibration
-   * For more info on PC Calibration click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#pc-calibration)
 12. Enable/Disable Display Shifts
-   * Check the "Display Shifts" box to enable output of Strain Tensor to command window through each cross-correlation iteration
+   * Check the "Display Shifts" box to enable output of Strain Tensor to command window and display the shifts plotted on the reference and experimental image through each cross-correlation iteration
+   * For more information, click [here]( https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#display-shifts)
 13. Run OpenXY
    * Select the green "Run" button on MainGUI to start the cross-correlation analysis
    * PC Calibration will appear if selected
