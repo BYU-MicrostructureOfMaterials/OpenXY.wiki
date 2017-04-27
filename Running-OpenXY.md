@@ -119,7 +119,7 @@ These instructions assume a basic understanding of Matlab functionality.
 1. **Calculate Strain:** Toggles whether or not strain is calculated when cross corelation is run.
 2. **Reference Image Type:** Specifies the type and location of the reference images used in the cross-correlation analysis
    * Simulated-Kinematic: Kinematically simulated patterns. Allows for absolute strain measurement.
-   * Simulated-Dynamic: Dynamicaly simulated Patterns. Allows for absolute strain measurement. **Note:** Requires EMsoft. For information on installing EMsoft, click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-and-Configuring-EMsoft).
+   * Simulated-Dynamic: Dynamically simulated Patterns. Allows for absolute strain measurement. **Note:** Requires EMsoft. For information on installing EMsoft, click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-and-Configuring-EMsoft).
    * Real-Grain Ref: Selects a single reference pattern from a central position in each grain. Enables (10)
    * Real-Single Ref: User selects a reference image in (3) using the image's index ((3) will change from "Iteration Limit" to "Ref Image Index" when a Real reference pattern method is selected.)
 3. **Iteration Limit** OR **Ref Image Index:** 
@@ -135,7 +135,7 @@ These instructions assume a basic understanding of Matlab functionality.
    * Find Grains: OpenXY manually locates grains. Enables (8)
 8. **Minimum Grain Size:** Determines the minimum size of each grain when the Find Grains option is used.
 9. **Display Grain Map:** Displays a plot representing the individual grains in the scan.
-10. **Edit Ref Points:** Edit the points used as refrence images when Real-Grain Ref option is used.
+10. **Edit Ref Points:** Edit the points used as reference images when Real-Grain Ref option is used.
 11. **Calculated Dislocation Density:** Check to enable dislocation density calculation. Will add an alpha_data structure to output file containing dislocation density data. Enables (12)-(13).
 12. GND Method:** Selects which method is used to calculate dislocation density:
    * Full Cross-Correlation:
@@ -152,8 +152,8 @@ These instructions assume a basic understanding of Matlab functionality.
 15. **Split Dislocation Density:** Enables (16)
 16. **Nye terms to include:**
    * Nye-Kroner:
-   * Nye-Kroner (pantleon):
-   * Distortion-Matchin:
+   * Nye-Kroner (Pantleon):
+   * Distortion-Matching:
 17. **Select Kernal Avg Miso File:**
 18. Displays the name of the selected file.
 19. Displays the folder where the selected file is saved.
@@ -180,7 +180,7 @@ The ROI Settings menu can only be opened once a scan file and first image have b
    * Standard:
    * local thresh:
 9. **Image Filter Values:** Same as ROIFilter (7), but for entire image. Called in GetDefGradientTensor.m to ReadEBSDImage.m to custimfilt.m.
-10. **Hide ROIs:** Stops displaying the ROIs on the filtered immage (2).
+10. **Hide ROIs:** Stops displaying the ROIs on the filtered image (2).
 11. **Save:** Saves all changes made.
 11. **Close:** Discards all unsaved changes and returns to MainGUI.
 
@@ -193,7 +193,7 @@ The ROI Settings menu can only be opened once a scan file and first image have b
 3. **Sample Azimuthal:** The anticlockwise angle between the positive x-axis of the phosphorus screen and the projection of the normal vector of the sample onto the xy plane of the phosphorus screen.
 4. **Camera Elevation (deg):** The inclination of the camera normal to the horizontal. 
 5. **Camera Azimuthal (deg):** The anticlockwise angle between the positive x-axis of the phosphorus screen and the projection of the normal vector of the camera onto the xy plane of the phosphorus screen.
-6. **Screen Size:** The scale of the scans in microns/pixle.
+6. **Screen Size:** The scale of the scans in microns/pixel.
 7. **Close:** Discards any unsaved changes and closes the GUI.
 8. **Save:** Saves the current settings.
 
@@ -202,14 +202,14 @@ Uses strain minimization on a number of selected points to correct the pattern c
 ![Pattern Center Calibration](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/PCGUI.PNG)
 
 1. **Pattern Center List:** Lists of pattern center calibrations.
-2. **Edit PC:** Opens the PCEdit GUI to edit the currently selected Patern center calibration.
+2. **Edit PC:** Opens the PCEdit GUI to edit the currently selected Pattern center calibration.
 3. **Remove PC:** Delete currently selected pater center calibration.
 4. **Pattern Center Type:** Choose the type of calculation to compute the new pattern center. You can choose from the following options:
   * Strain Minimization:
   * Grid: 
-  * Manual: Manualy enter the position of the pattern center.
+  * Manual: Manually enter the position of the pattern center.
 5. **Add New PC:** Opens the PCEdit GUI to adjust settings to create a new pattern center calibration, then runs the calculations. **Note:** this process can take several hours.
-6. **Auto-Run OpenXY:** If this box is checked when Add new PC is selected, OpenXY will automaticaly run after patern center calculations are complete.
+6. **Auto-Run OpenXY:** If this box is checked when Add new PC is selected, OpenXY will automatically run after pattern center calculations are complete.
 7. X Star: The x coordinate of the pattern center.
 8. Y Star: The y coordinate of the pattern center.
 9. Z Star: The z coordinate of the pattern center.
@@ -218,20 +218,20 @@ Uses strain minimization on a number of selected points to correct the pattern c
 12. **IPF Plot:** Plots the inverse pole figures for the entire scan.
 13. **IQ Plot:** Plots the image quality for the entire scan.
 14. **Plot GB's** If this box is checked, will also plot the grain boundaries. **Note:** Not available with PC Plot.
-15. **X Star:** Enter the coordinate for X star. Will automaticaly convert between OIM & HKL.
-16. **Y Star:** Enter the coordinate for Y star. Will automaticaly convert between OIM & HKL.
-17. **Z Star:** Enter the coordinate for Z star. Will automaticaly convert between OIM & HKL.
+15. **X Star:** Enter the coordinate for X star. Will automatically convert between OIM & HKL.
+16. **Y Star:** Enter the coordinate for Y star. Will automatically convert between OIM & HKL.
+17. **Z Star:** Enter the coordinate for Z star. Will automatically convert between OIM & HKL.
 18. **PC type:** Select the type of pattern center calibration.
 19. **Plane Fit:** Select the type of plane fit.
-20. **Name:** Name this patrern center calibration.
+20. **Name:** Name this pattern center calibration.
 21. **Done:** Close the PCEdit GUI and either save the changes or begin pattern center calculations.
-22. **Cancel:** Close the PCEdit GUI without either savin the changes or begining pattern center calculations.
+22. **Cancel:** Close the PCEdit GUI without either saving the changes or beginning pattern center calculations.
 23. **Number of Patterns:** Enter the number of patterns used in pattern center calibration. 
 24. **Number of Points per Pattern:** Enter the number of points per pattern.
 25. **Step Size:** The size of steps taken
 26. **Point Selection:**
-  * Automatic: Automaticaly aranges the points in a square grid.
-  * Manual: Allows the user to manualy select points used in the pattern center calibration.
+  * Automatic: Automatically arranges the points in a square grid.
+  * Manual: Allows the user to manually select points used in the pattern center calibration.
 21. **Select Points:** Displays a plot that allows the user to select the points used in pattern center calibration.
 28. **Plot Type:**
   * Inverse Pole Figure: Displays the inverse pole figure plot of the scan.
