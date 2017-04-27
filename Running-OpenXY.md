@@ -114,7 +114,7 @@ These instructions assume a basic understanding of Matlab functionality.
 31. **Open All Menus:** Opens all menu GUIs.
 
 ###Display Shifts
-![Display Shifts](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/Shifts.PNG)
+![Display Shifts](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/WikiEdit/Documentation/Shifts.JPG)
 
 This option will display each image of the scan alongside the corresponding reference image. On top of these images will be the calculated shifts of each of the ROIs. The green lines represent the shifts that are used to calculate the deformation gradient tensor, while the red ones are outliers that are ignored in the calculation. Outliers are determined according to the Standard Deviation option (4) in [Advanced Settings](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#advanced-settings). The blue lines are the shifts predicted by the final deformation gradient tensor.
 
