@@ -247,7 +247,7 @@ Generates several plots for displaying results from OpenXY
 3. **Components:** Individual components (plots) of calculated parameters listed in (2). Double-click to remove from the list.
 4. **Plot Selected:** Plot all selected calculations (2) and their corresponding components (3)
 5. **Select Results File:** Opens a window to select an AnalysisParams_...mat results file. Must contain the Settings structure. Must contain analysis_params structure to plot dislocation density. Will auto-detect line scans and add options to generate line-scan-specific plots.
-6. **Available for Calculation:** Drop-down menu with all available plots:
+6. **Available for Calculation:** Drop-down menu with available plots, depending on what you chose to compute in Advanced Settings:
    * Strain: Generates 6 plots of individual strain components
    * Dislocation Density: Generates 4 plots of dislocation density: 3 plots of individual components and 1 total.
    * Split Dislocation Density: 
@@ -256,7 +256,8 @@ Generates several plots for displaying results from OpenXY
 7. **Add to Plotted Measures:** Adds currently selected calculation in (6) to (2) and (3)
 8. **Strain Min:** Minimum value of strain axis in strain plots
 9. **Strain Max:** Maximum value of strain axis in strain plots
-10. **Show Grain Boundaries:** 
+10. **Show Grain Boundaries:** Plots he grain boundaries on top of the selected plot methods.
+  - **Note:** 11-12 only available if dislocation density was computed during cross-correlation.
 11. **Dislo Min:** Minimum value of the dislocation axis in dislocation density plots
 12. **Dislo Max:** Maximum value of the dislocation axis in dislocation density plots
 13. **Set Dislocation Defaults:** Calculates (11) and (12) based on data.
