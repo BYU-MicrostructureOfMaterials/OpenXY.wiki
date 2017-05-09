@@ -9,7 +9,7 @@
 ***   
 
 ![Select_Material](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/Select_Material.png)   
-   * **NOTE:** See the [Supplemental Programs] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Supplemental-Programs#new-material-gui) documentation to learn how to use the New Material GUI if your material name is not already in OpenXY.   
+   * **NOTE:** See the [Supplemental Programs](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Supplemental-Programs#new-material-gui) documentation to learn how to use the New Material GUI if your material name is not already in OpenXY.   
 
 ***
 
@@ -89,4 +89,4 @@
 
 ***
 
-* OpenXY is now ready to use dynamically simulated images.  See the [OpenXY documentation] (https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#contents) in this wiki to learn how to continue the cross correlation analysis.
+* OpenXY is now ready to use dynamically simulated images.  See the [OpenXY documentation](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#contents) in this wiki to learn how to continue the cross correlation analysis.
