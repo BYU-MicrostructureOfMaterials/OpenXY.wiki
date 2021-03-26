@@ -4,6 +4,8 @@ A \OpenXY... reference refers to files within your local OpenXY directory, usual
 
 The sample set used in this example can be found [here](https://github.com/BYU-MicrostructureOfMaterials/DataSample_Steel). Download or clone the repository. A \Data Sample (Steel)\... reference refers to the location of this data set.
 
+Toolboxes Needed: **Image Processing Toolbox** and **Parallel Computing Toolbox**
+
 1. Install OpenXY (for installation instructions click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Installing-OpenXY))
 2. Open and run \OpenXY\Code\RunOpenXY.m in Matlab (Opens [MainGUI](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#maingui))
 3. **Select Scan File:** Click "Select Scan File" and select \Data Sample (Steel)\Steel-Ferrite-Martensite 40000X w 1x1 Pats.ang
