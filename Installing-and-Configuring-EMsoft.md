@@ -1,92 +1,50 @@
 ## What is EMsoft?
    * Click [here](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Detailed-Description-of-Functionality#emsoft) to read a brief description of its functionality with OpenXY.
 
-## Create Folder Structure   
-   * Create two folders, each one under your user top directory.  Name the first "EMsoft" and the second "EMdata."   
+Setup Instructions
+1)	Download EMsoft latest OSX build from http://www.bluequartz.net/binaries/EMsoft/experimental/ (pick the latest date)
+2)	Unpack rar or unzip
+3)	For Mac, run dmg file (or move .app to the Applications directory). Go to finder and right click EMsoftBenchtop.app to show contents of app. Open terminal window and go to the bin folder under the app contents
+4)	For Windows, copy the file named ‘tbb.dll’ into the folder named ‘bin’
+5)	Run EMsoftinit
+6)	Go to /Users/**yourname**/.config/EMsoft (type command/shift/g to go to hidden folders), and edit the EMsoftConfig.json file, by adding the correct path names to different folders
+(note – this probably means that we do not need to add the EMsoft bin directory to the path of the mac)
 
-***
+Example .json file:
+For Mac
+{
+    	"EMsoftpathname": "/Applications/EMsoftWorkbench.app/Contents/bin/",
+	    "EMXtalFolderpathname": "/Users/fullwood/Documents/EMsoft/EMdata/XtalFolder/",
+	    "EMdatapathname": "/Users/fullwood/Documents/EMsoft/EMdata/",
+	    "EMtmppathname": "/Users/fullwood/.config/EMsoft/tmp/",
+	    "EMsoftLibraryLocation": "/Users/fullwood/",
+  	  "Release": "No",
+	    "Develop": "No",
+  	  "UserName": "fullwood",
+  	  "UserEmail": "dfullwood@byu.edu",
+  	  "UserLocation": "Brigham Young University"
+}
 
-![EMsoft outer folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoft_outer_Folder_copy.png)   
+For Windows (saving EMsoft software into Documents)
+{
+"EMsoftpathname": "C:\Users\fullwood\Documents\EMsoft",
+"EMXtalFolderpathname": "C:\Users\fullwood\Documents\EMsoft\EMPlay\XtalFolder",
+	"EMdatapathname": "C:\Users\fullwood\Documents\EMsoft\EMPlay",
+	"EMtmppathname": "C:\Users\fullwood\.config\EMsoft\tmp\",
+	"EMsoftLibraryLocation": "C:\Users\fullwood\Documents\EMsoft\bin",
+	"Release": "No",
+	"Develop": "No",
+	"UserName": "fullwood",
+	"UserEmail": "dfullwood@byu.edu",
+	"UserLocation": "Brigham Young University"
+}
 
-***
-
-   Inside EMdata, create a folder named XtalFolder.   
-
-***
-
-![EMdata folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMdata_folder_copy.png)   
-
-***
-
-   NOTE: EMsoft will contain all of the code required to run the programs.  EMdata will hold all of your output files and data performed by EMsoft.  The input files end with '.nml.'  The output files end with '.h5.'  XtalFolder is where all of the '.xtal' (material crystal structure) files will be stored.   
-## Download or Compile the Code
-   * Download the code: http://muri.materials.cmu.edu/?p=858  
-   NOTE: There is also a link to an [instruction manual](http://muri.materials.cmu.edu/wp-content/uploads/2015/11/EMsoft.pdf) towards the top of the page.   
-
-***   
-
-![EMsoft website](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/website.png)   
-
-***
-
-   OR download the binary files from GitHub: https://github.com/marcdegraef/EMsoft   
-   
-* Unpack the file downloaded from the MURI website (if you chose to not compile).      
-* Copy all of the downloaded or compiled code into the "EMsoft" folder and delete the "EMsoft-3.0-OSX" folder that was automatically created (if code was downloaded).     
-
-***
-
-![EMsoft folder](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoft_Folder_copy.png) 
-
-***
-  
-## Download Additional Software
-   * XCode is the preferred text editing app (do not use the default "TextEdit").
-     * https://developer.apple.com/xcode/download/ 
-   * The HDF5 viewer allows you to edit and view the output '.h5' and '.xtal' files.
-     * http://www.hdfgroup.org/products/java/release/download.html   
-
-
-## Environment Variables
-* Path Variable
-     * Open the terminal with admin privileges and type the following command:   
-     **sudo nano /etc/paths**   
-     NOTE: You will need to have **_Admin privileges_** and will be prompted to enter the password for your account.
-     * Add the following to the end of the file:   
-       **/Some/absolute/path/EMsoft/bin**   
-     * Click ^X (control-X) then 'Y' then return to save it.
-
-***
-
-![etc_path](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/etc_path.png)   
-
-***   
-
-*  json file:
-     * Open Terminal
-     * Navigate to the EMsoft/bin folder using the following command, inserting the path to the folders made above in _Create Folder Structure_ (see example in the figure below).   
-   **cd /Users/[USER]/[PATH]/[TO]/[EMSOFT]/EMsoft/bin**   
-     * In the Terminal window, type the following command to run the EMsoftinit program.  This creates the configuration file inside the "[home].config/EMsoft" folder.
-
-***
-
-![EMsoftinit](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/EMsoftinit.png)
-
-***
-   
-   * Follow the prompts to complete the file.  Below is a template preview:   
-
-***
-
-![json](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/master/Documentation/json_file.png)
-
-***
-
-   * Finding the hidden [home].config folder (only needed for edits made to .json file after creation)
-      * Enter the following command in the Terminal window to show hidden files in Finder:   
-         **defaults write com.apple.finder AppleShowAllFiles YES**   
-      * Go to your home folder and locate the .config folder.  It will show up in washed-out text (signifying that it is a hidden folder).
-      * To hide the hidden folder again, use the following command:   
-         **defaults write com.apple.finder AppleShowAllFiles NO**   
-
-* EMsoft is now ready for use.  See the [Running EMsoft](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-EMsoft#test-to-make-sure-emsoft-works-independent-of-openxy) page on this wiki to learn how to use the software.
+7)	Follow instructions in the Wiki to set up the xtal file for your material, and put it in the EMXtalFolderpathname, as per the .json file (the old .xtal files seem to work fine)
+8)	Run EMMCOpenCL -t to setup template for .nml file
+If this does not work (as assumed for all template files below), get the template from the app Contents/bin/NamelistTemplates folder (EMMCOpenCL.template); do not use the old templates in the Contents/examples folder!!
+9)	Run EMMCOpen on the nml file that you set up (e.g. EMMCOpenCL Si_EMMC.nml) to get the .h5 Monte Carlo file (e.g. Si_MCoutput.h5)
+10)	Copy BetheParameters.template from /NamelistTemplates to the EMdata folder and rename to .nml
+11)	Copy EMEBSDmaster.template to EMdata folder; change extension to .nml and put the correct .h5 file target in.
+12)	Run EMEBSDmaster EMEBSDmaster.nml from terminal
+13)	Copy EMEBSD.template to EMdata folder; change extension to .nml; add the correct .h5 target file and setup the Euler angles file, and give the correct file name for this in the .nml file
+14)	Run EBSD on the EBSD nml file.
