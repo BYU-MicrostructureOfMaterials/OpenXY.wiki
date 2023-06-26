@@ -80,7 +80,7 @@
    * Click 'Select Scan File' and 'Select First Image' and locate your .ang or .ctf and image files.
    * Also in MainGUI, click on the Settings drop down menu.
    * Click on Advanced Settings, and in the top drop down menu called 'Reference Image Type', select 'Simulated-Dynamic'.  
-      * The program might prompt you to locate your EMsoft path if it your first time.  Click OK on the warning message, click on your EMsoft folder, and then click OPEN in the bottom right corner of the window.   
+      * The program might prompt you to locate your EMsoft path if it your first time.  Click OK on the warning message, click on your EMsoft folder, and then click OPEN in the bottom right corner of the window.  
    * At the bottom of the menu, click 'Save & Close'.  
 
 ***
@@ -90,3 +90,8 @@
 ***
 
 * OpenXY is now ready to use dynamically simulated images.  See the [OpenXY documentation](https://github.com/BYU-MicrostructureOfMaterials/OpenXY/wiki/Running-OpenXY#contents) in this wiki to learn how to continue the cross correlation analysis.
+
+***
+
+## Additional Information
+* link [here](https://raw.githubusercontent.com/BYU-MicrostructureOfMaterials/OpenXY/Bethany/Documentation/EMsoftDocumentation2.0.pdf)
